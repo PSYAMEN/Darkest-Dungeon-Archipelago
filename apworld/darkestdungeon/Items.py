@@ -33,11 +33,11 @@ item_list: List [DDItem] = [
     #Building upgrades
 
     #Tavern
-    DDItem("Tavern (Bar) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=USEFUL),
+    DDItem("Tavern (Bar) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=PROGRESSION),
 
-    DDItem("Tavern (Gambling) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=USEFUL),
+    DDItem("Tavern (Gambling) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=PROGRESSION),
 
-    DDItem("Tavern (Brothel) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=USEFUL),
+    DDItem("Tavern (Brothel) - Upgrade",ItemType.BuildingUpgrade,["tavern","progressive"],6,usefulness=PROGRESSION),
 
     #Coach
     DDItem("Stage Coach (Network) - Upgrade",ItemType.BuildingUpgrade,["coach","progressive"],5,usefulness=PROGRESSION),
@@ -47,12 +47,12 @@ item_list: List [DDItem] = [
     DDItem("Stage Coach (Recruits) - Upgrade",ItemType.BuildingUpgrade,["coach","progressive"],3,usefulness=PROGRESSION),
 
     #Wagon
-    DDItem("Nomad Wagon (Size) - Upgrade",ItemType.BuildingUpgrade,["wagon","progressive"],4,usefulness=USEFUL),
+    DDItem("Nomad Wagon (Size) - Upgrade",ItemType.BuildingUpgrade,["wagon","progressive"],4,usefulness=PROGRESSION),
  
-    DDItem("Nomad Wagon (Network) - Upgrade",ItemType.BuildingUpgrade,["wagon","progressive"],5,usefulness=USEFUL),
+    DDItem("Nomad Wagon (Network) - Upgrade",ItemType.BuildingUpgrade,["wagon","progressive"],5,usefulness=PROGRESSION),
 
     #Survivalist
-    DDItem("Survivalist (Bonfire) - Upgrade",ItemType.BuildingUpgrade,["survivalist","progressive"],5,usefulness=USEFUL),
+    DDItem("Survivalist (Bonfire) - Upgrade",ItemType.BuildingUpgrade,["survivalist","progressive"],5,usefulness=PROGRESSION),
 
     #Blacksmith
     DDItem("Blacksmith (Weaponsmithing) - Upgrade",ItemType.BuildingUpgrade,["blacksmith","progressive"],4,usefulness=PROGRESSION),
@@ -67,18 +67,18 @@ item_list: List [DDItem] = [
     DDItem("Guild (Training) - Upgrade",ItemType.BuildingUpgrade,["guild","progressive"],5,usefulness=PROGRESSION),
 
     #Sanitarium
-    DDItem("Sanitarium (Treatment) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],5,usefulness=USEFUL),
+    DDItem("Sanitarium (Treatment) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],5,usefulness=PROGRESSION),
     
-    DDItem("Sanitarium (Medical) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],5,usefulness=USEFUL),
+    DDItem("Sanitarium (Medical) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],5,usefulness=PROGRESSION),
     
-    DDItem("Sanitarium (Cells) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],4,usefulness=USEFUL),
+    DDItem("Sanitarium (Cells) - Upgrade",ItemType.BuildingUpgrade,["sanitarium","progressive"],4,usefulness=PROGRESSION),
 
     #Abbey
-    DDItem("Abbey (Cloister) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=USEFUL),
+    DDItem("Abbey (Cloister) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=PROGRESSION),
 
-    DDItem("Abbey (Transept) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=USEFUL),
+    DDItem("Abbey (Transept) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=PROGRESSION),
 
-    DDItem("Abbey (Penance) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=USEFUL),
+    DDItem("Abbey (Penance) - Upgrade",ItemType.BuildingUpgrade,["abbey","progressive"],6,usefulness=PROGRESSION),
 
     #Bosses/Credit
 
