@@ -12,8 +12,7 @@ class LocationType(Enum):
     Boss = 1
     Trinket = 2
     Lore = 3
-    Dungeon = 4
-    Other = 5
+    DDAssault = 4
 
 
 @dataclass
@@ -157,53 +156,55 @@ location_list: List[DDLocation] = [
     # BOSSES
 
     # Ruins
-    DDLocation("Defeat Necromancer - Apprentice", LocationType.Boss, ["ruins", "boss"]),
-    DDLocation("Defeat Necromancer - Veteran", LocationType.Boss, ["ruins", "boss"]),
-    DDLocation("Defeat Necromancer - Champion", LocationType.Boss, ["ruins", "boss"]),
+    DDLocation("Defeat Necromancer - 1", LocationType.Boss, [ "boss","necromancer"]),
+    DDLocation("Defeat Necromancer - 2", LocationType.Boss, [ "boss","necromancer"]),
+    DDLocation("Defeat Necromancer - 3", LocationType.Boss, [ "boss","necromancer"]),
 
-    DDLocation("Defeat Prophet - Apprentice", LocationType.Boss, ["ruins", "boss"]),
-    DDLocation("Defeat Prophet - Veteran", LocationType.Boss, ["ruins", "boss"]),
-    DDLocation("Defeat Prophet - Champion", LocationType.Boss, ["ruins", "boss"]),
+    DDLocation("Defeat Prophet - 1", LocationType.Boss, [ "boss","prophet"]),
+    DDLocation("Defeat Prophet - 2", LocationType.Boss, [ "boss","prophet"]),
+    DDLocation("Defeat Prophet - 3", LocationType.Boss, [ "boss","prophet"]),
 
     # Weald
-    DDLocation("Defeat Hag - Apprentice", LocationType.Boss, ["weald", "boss"]),
-    DDLocation("Defeat Hag - Veteran", LocationType.Boss, ["weald", "boss"]),
-    DDLocation("Defeat Hag - Champion", LocationType.Boss, ["weald", "boss"]),
+    DDLocation("Defeat Hag - 1", LocationType.Boss, [ "boss","hag"]),
+    DDLocation("Defeat Hag - 2", LocationType.Boss, [ "boss","hag"]),
+    DDLocation("Defeat Hag - 3", LocationType.Boss, [ "boss","hag"]),
 
-    DDLocation("Defeat Brigand Pounder - Apprentice", LocationType.Boss, ["weald", "boss"]),
-    DDLocation("Defeat Brigand Pounder - Veteran", LocationType.Boss, ["weald", "boss"]),
-    DDLocation("Defeat Brigand Pounder - Champion", LocationType.Boss, ["weald", "boss"]),
+    DDLocation("Defeat Pounder - 1", LocationType.Boss, [ "boss","pounder"]),
+    DDLocation("Defeat Pounder - 2", LocationType.Boss, [ "boss","pounder"]),
+    DDLocation("Defeat Pounder - 3", LocationType.Boss, [ "boss","pounder"]),
 
     # Warrens
-    DDLocation("Defeat Swine Prince - Apprentice", LocationType.Boss, ["warrens", "boss"]),
-    DDLocation("Defeat Swine Prince - Veteran", LocationType.Boss, ["warrens", "boss"]),
-    DDLocation("Defeat Swine Prince - Champion", LocationType.Boss, ["warrens", "boss"]),
+    DDLocation("Defeat Swine - 1", LocationType.Boss, [ "boss","swine"]),
+    DDLocation("Defeat Swine - 2", LocationType.Boss, [ "boss","swine"]),
+    DDLocation("Defeat Swine - 3", LocationType.Boss, [ "boss","swine"]),
 
 
-    DDLocation("Defeat Flesh Prince - Apprentice", LocationType.Boss, ["warrens", "boss"]),
-    DDLocation("Defeat Flesh Prince - Veteran", LocationType.Boss, ["warrens", "boss"]),
-    DDLocation("Defeat Flesh Prince - Champion", LocationType.Boss, ["warrens", "boss"]),
+    DDLocation("Defeat Flesh - 1", LocationType.Boss, [ "boss","flesh"]),
+    DDLocation("Defeat Flesh - 2", LocationType.Boss, [ "boss","flesh"]),
+    DDLocation("Defeat Flesh - 3", LocationType.Boss, [ "boss","flesh"]),
 
     # Cove
-    DDLocation("Defeat Siren - Apprentice", LocationType.Boss, ["cove", "boss"]),
-    DDLocation("Defeat Siren - Veteran", LocationType.Boss, ["cove", "boss"]),
-    DDLocation("Defeat Siren - Champion", LocationType.Boss, ["cove", "boss"]),
+    DDLocation("Defeat Siren - 1", LocationType.Boss, [ "boss","siren"]),
+    DDLocation("Defeat Siren - 2", LocationType.Boss, [ "boss","siren"]),
+    DDLocation("Defeat Siren - 3", LocationType.Boss, [ "boss","siren"]),
 
-    DDLocation("Defeat Crew - Apprentice", LocationType.Boss, ["cove", "boss"]),
-    DDLocation("Defeat Crew - Veteran", LocationType.Boss, ["cove", "boss"]),
-    DDLocation("Defeat Crew - Champion", LocationType.Boss, ["cove", "boss"]),
+    DDLocation("Defeat Crew - 1", LocationType.Boss, [ "boss","crew"]),
+    DDLocation("Defeat Crew - 2", LocationType.Boss, [ "boss","crew"]),
+    DDLocation("Defeat Crew - 3", LocationType.Boss, [ "boss","crew"]),
 
+    #Vvulf
+    DDLocation("Defeat Vvulf", LocationType.Boss, [ "boss","vvulf"]),
     # TRINKETS
     #Boss reward
-    DDLocation("Find Crew's Bell", LocationType.Trinket, ["trinket", "cove"]),
-    DDLocation("Find Flesh's Heart", LocationType.Trinket, ["trinket", "warrens"]),
-    DDLocation("Find Fuseman's Matchstick", LocationType.Trinket, ["trinket", "weald"]),
-    DDLocation("Find Hag's Ladle", LocationType.Trinket, ["trinket", "weald"]),
-    DDLocation("Find Necromancer's Collar", LocationType.Trinket, ["trinket", "ruins"]),
-    DDLocation("Find Prophet's Eye", LocationType.Trinket, ["trinket", "ruins"]),
-    DDLocation("Find Siren's Conch", LocationType.Trinket, ["trinket", "cove"]),
-    DDLocation("Find Vvulf's Tassel", LocationType.Trinket, ["trinket", "brigands"]),
-    DDLocation("Find Wilbur's Flag", LocationType.Trinket, ["trinket", "warrens"]),
+    DDLocation("Find Crew's Bell", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Flesh's Heart", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Fuseman's Matchstick", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Hag's Ladle", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Necromancer's Collar", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Prophet's Eye", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Siren's Conch", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Vvulf's Tassel", LocationType.Trinket, ["trinket","boss"]),
+    DDLocation("Find Wilbur's Flag", LocationType.Trinket, ["trinket","boss"]),
 
     # Ancestor Trinkets
     DDLocation("Find Ancestor's Coat", LocationType.Trinket, ["trinket", "ancestor"]),
@@ -225,24 +226,24 @@ location_list: List[DDLocation] = [
 
 
 
-    DDLocation("Find Barristan's Head",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Dismas's Head",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Junia's Head",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Aria Box",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Crescendo Box",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Overture Box",LocationType.Trinket,["trinket","miniBoss"]),
-    DDLocation("Find Tempting Goblet",LocationType.Trinket,["trinket","ruins","miniBoss"]),
+    DDLocation("Find Barristan's Head",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Dismas's Head",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Junia's Head",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Aria Box",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Crescendo Box",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Overture Box",LocationType.Trinket,["trinket","enemy"]),
+    DDLocation("Find Tempting Goblet",LocationType.Trinket,["trinket","enemy"]),
 
     #DD Relics
-    DDLocation("Find Talisman of the Flame 1",LocationType.Trinket,["trinket","dd"]),
-    DDLocation("Find Talisman of the Flame 2",LocationType.Trinket,["trinket","dd"]),
-    DDLocation("Find Talisman of the Flame 3",LocationType.Trinket,["trinket","dd"]),
+    DDLocation("Find Talismant of the Flame 1",LocationType.Trinket,["trinket","talisment"]),
+    DDLocation("Find Talismant of the Flame 2",LocationType.Trinket,["trinket","talisment"]),
+    DDLocation("Find Talismant of the Flame 3",LocationType.Trinket,["trinket","talisment"]),
 
     #Shreik Relics
-    DDLocation("Find Callous Talon",LocationType.Trinket,["trinket","weald"]),
-    DDLocation("Find Distended Crowseye",LocationType.Trinket,["trinket","weald"]),
-    DDLocation("Find Molted Tailfeather",LocationType.Trinket,["trinket","weald"]),
-    DDLocation("Find Molted Wingfeather",LocationType.Trinket,["trinket","weald"]),
+    DDLocation("Find Callous Talon",LocationType.Trinket,["trinket","shreik"]),
+    DDLocation("Find Distended Crowseye",LocationType.Trinket,["trinket","shreik"]),
+    DDLocation("Find Molted Tailfeather",LocationType.Trinket,["trinket","shreik"]),
+    DDLocation("Find Molted Wingfeather",LocationType.Trinket,["trinket","shreik"]),
 
     # LORE
     DDLocation("Find A Trampled Journal 1", LocationType.Lore, ["lore"]),
@@ -271,9 +272,10 @@ location_list: List[DDLocation] = [
     DDLocation("Find The Blackest of Fates 5", LocationType.Lore, ["lore"]),
 
     # DARKEST DUNGEON
-    DDLocation("Complete Darkest Dungeon Assault 1", LocationType.Dungeon, ["dd"]),
-    DDLocation("Complete Darkest Dungeon Assault 2", LocationType.Dungeon, ["dd"]),
-    DDLocation("Complete Darkest Dungeon Assault 3", LocationType.Dungeon, ["dd"]),
+    DDLocation("Complete Darkest Dungeon Assault 1", LocationType.DDAssault, ["dd"]),
+    DDLocation("Complete Darkest Dungeon Assault 2", LocationType.DDAssault, ["dd"]),
+    DDLocation("Complete Darkest Dungeon Assault 3", LocationType.DDAssault, ["dd"]),
+    DDLocation("Complete Darkest Dungeon Assault 4", LocationType.DDAssault, ["dd"])
 ]
 
 
@@ -281,28 +283,10 @@ location_list: List[DDLocation] = [
 # AUTOMATIC ITEM GROUPS
 # =========================
 
-location_name_groups: Dict[str, Set[str]] = {}
+location_groups: Dict[str, Set[str]] = {}
 
 for location in location_list:
-    for tracker in location.tracker_strings:
-        location_name_groups.setdefault(tracker, set()).add(location.name)
+    location_groups.setdefault(location.tracker_strings[0], set()).add(location.name)
 
 
-# =========================
-# AUTOMATIC LOCATION IDS
-# =========================
 
-location_name_to_id = {
-    location.name: base_id + i
-    for i, location in enumerate(location_list)
-}
-
-
-# =========================
-# LOCATION LOOKUP
-# =========================
-
-location_table: Dict[str, DDLocation] = {
-    location.name: location
-    for location in location_list
-}
