@@ -3,9 +3,9 @@ CXX = g++
 CXXFLAGS = -Wall -Wextra -std=c++23
 
 TARGET = main
-SOURCES = main.cpp ModGenerator.cpp
+SOURCES = src/main.cpp src/ModGenerator.cpp
 OBJECTS = $(SOURCES:.cpp=.o)
-HEADERS = ModGenerator.hpp
+HEADERS = src/ModGenerator.hpp
 
 all: $(TARGET)
 
