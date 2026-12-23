@@ -446,8 +446,8 @@
             { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -462,8 +462,8 @@
             { "type" : "trinket", "chances" : 35, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 8, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 2, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -478,8 +478,8 @@
             { "type" : "trinket", "chances" : 35, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 12, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -494,8 +494,8 @@
             { "type" : "trinket", "chances" : 35, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 12, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -510,7 +510,7 @@
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "collector" }}
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ap_collector" }}
          ]
       },
       {
@@ -525,8 +525,8 @@
             { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 2, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -541,7 +541,7 @@
             { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 0, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "madman" }}
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ap_madman" }}
          ]
       },
       {
@@ -552,7 +552,7 @@
          [
             { "type" : "nothing", "chances" : 0, "data" : { }},
             { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ancestral" }}
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ap_ancestral" }}
          ]
       },
       {
@@ -567,8 +567,8 @@
             { "type" : "trinket", "chances" : 35, "data" : { "rarity" : "uncommon" }},
             { "type" : "trinket", "chances" : 12, "data" : { "rarity" : "rare" }},
             { "type" : "trinket", "chances" : 5, "data" : { "rarity" : "very_rare" }},
-            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ancestral" }},
-            { "type" : "trinket", "chances" : 40, "data" : { "rarity" : "courtier" }}
+            { "type" : "trinket", "chances" : 3, "data" : { "rarity" : "ap_ancestral" }},
+            { "type" : "trinket", "chances" : 40, "data" : { "rarity" : "ap_courtier" }}
          ]
       },
       {
@@ -614,7 +614,7 @@
          "entries" :
          [
             { "type" : "nothing", "chances" : 0, "data" : { }},
-            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ancestral_shambler" }}
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ap_ancestral_shambler" }}
          ]
       },
       {
@@ -656,7 +656,7 @@
          "entries" :
          [
             { "type" : "nothing", "chances" : 0, "data" : { }},
-            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ancestral" }}
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "ap_ancestral" }}
          ]
       },
       {

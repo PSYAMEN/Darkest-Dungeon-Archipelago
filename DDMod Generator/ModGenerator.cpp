@@ -45,15 +45,14 @@ ModGenerator::ModGenerator(std::string replacments_path){
             }
         }
     }
-    for (auto i : items){
-        std::cout<<i.first<<std::endl;
-    }
+    //for (auto i : items){
+    //    std::cout<<i.first<<std::endl;
+    //}
+    content.close();
 }
 
 ModGenerator::~ModGenerator(){
 }
-
-
 
 void ModGenerator::APStringsGenerate(std::string ap_strings_path){
     std::ifstream base_file("./base/archipelago_items_base.string_table.xml");
@@ -64,16 +63,81 @@ void ModGenerator::APStringsGenerate(std::string ap_strings_path){
     while(getline(base_file,line)){
         file_content.push_back(line);
     }
-
+    base_file.close();
     for( auto item : items){
         std::string& new_line=file_content[APStrings.find(item.first)->second-1];
         new_line.replace(new_line.find("placeholder"),11,item.second);
     }
-    std::ofstream new_file_content(ap_strings_path);
+    std::ofstream 
+        output_file(ap_strings_path);
     for(auto i : file_content){
-        if(!i.contains("placeholder"))new_file_content<<i<<'\n';
+        if(!i.contains("placeholder"))output_file<<i<<'\n';
+    }
+    output_file.close();
+}
+
+
+
+void ModGenerator::APLootSetter(std::string ap_loot_path){
+    bool ancestral=items.find("Find Ancestor's Pen")!=items.end();
+    bool ancestral_shuffler=items.find("Find Ancestor's Bottle")!=items.end();
+    bool madman=items.find("Find Aria Box")!=items.end();
+    bool collector=items.find("Find Dismas's Head")!=items.end();
+    bool courtier=items.find("Find Tempting Goblet")!=items.end();
+
+    if(ancestral || ancestral_shuffler || madman || collector || courtier){
+        std::ofstream output_file(ap_loot_path);
+        std::ifstream base_file("./base/loot.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(line.contains("ancestral\"") && ancestral){line.replace(line.find("ancestral\""),10,"ap_ancestral\"");}
+            if(line.contains("ancestral_shambler") && ancestral_shuffler){line.replace(line.find("ancestral_shambler"),18,"ap_ancestral_shambler");}
+            if(line.contains("madman") && madman){line.replace(line.find("madman"),6,"ap_madman");}
+            if(line.contains("collector") && collector){line.replace(line.find("collector"),9,"ap_collector");}
+            if(line.contains("courtier") && courtier){line.replace(line.find("courtier"),8,"ap_courtier");}
+            output_file<<line<<std::endl;
+        }
+        output_file.close();
+        base_file.close();
     }
 }
+void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
+    bool boss_crew=items.find("Find Crew's Bell")!=items.end();
+    bool boss_siren=items.find("Find Siren's Conch")!=items.end();
+    bool boss_cannon=items.find("Find Fuseman's Matchstick")!=items.end();
+    bool boss_hag=items.find("Find Hag's Ladle")!=items.end();
+    bool boss_necromancer=items.find("Find Necromancer's Collar")!=items.end();
+    bool boss_prophet=items.find("Find Prophet's Eye")!=items.end();
+    bool boss_wilbur=items.find("Find Wilbur's Flag")!=items.end();
+    bool boss_flesh=items.find("Find Flesh's Heart")!=items.end();
+    bool boss_tassle=items.find("Find Vvulf's Tassel")!=items.end();
+
+    if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle){
+        std::ofstream output_file(ap_plot_quest_path);
+        std::ifstream base_file("./base/quest.plot_quests.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(line.contains("boss_crew") && boss_crew){line.replace(line.find("boss_crew"),9,"ap_boss_crew");}
+            if(line.contains("boss_siren") && boss_siren){line.replace(line.find("boss_siren"),10,"ap_boss_siren");}
+            if(line.contains("boss_cannon") && boss_cannon){line.replace(line.find("boss_cannon"),11,"ap_boss_cannon");}
+            if(line.contains("boss_hag") && boss_hag){line.replace(line.find("boss_hag"),8,"ap_boss_hag");}
+            if(line.contains("boss_necromancer") && boss_necromancer){line.replace(line.find("boss_necromancer"),16,"ap_boss_necromancer");}
+            if(line.contains("boss_prophet") && boss_prophet){line.replace(line.find("boss_prophet"),12,"ap_boss_prophet");}
+            if(line.contains("boss_wilbur") && boss_wilbur){line.replace(line.find("boss_wilbur"),11,"ap_boss_wilbur");}
+            if(line.contains("boss_flesh") && boss_flesh){line.replace(line.find("boss_flesh"),10,"ap_boss_flesh");}
+            if(line.contains("boss_tassle") && boss_tassle){line.replace(line.find("boss_tassle"),11,"ap_boss_tassle");}
+            output_file<<line<<std::endl;
+        }
+        output_file.close();
+        base_file.close();
+    }
+}
+void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path){
+
+}
+
 void ModGenerator::Generate(std::string output_path){
     APStringsGenerate(output_path+"/localization/archipelago_items.string_table.xml");
+    APLootSetter(output_path+"/loot/loot.json");
+    APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
 };

@@ -87,5 +87,8 @@ public:
     ModGenerator(std::string replacments_path);
     ~ModGenerator();
     void APStringsGenerate(std::string ap_strings_path);
+    void APLootSetter(std::string ap_loot_path);
+    void APQuestSetter(std::string ap_plot_quest_path);
+    void APQuestGenerationSetter(std::string ap_quest_generations_path);
     void Generate(std::string output_path);
 };
