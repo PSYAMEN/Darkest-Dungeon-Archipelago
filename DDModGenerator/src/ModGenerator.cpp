@@ -62,7 +62,7 @@ ModGenerator::~ModGenerator(){
 }
 
 void ModGenerator::APStringsGenerate(std::string ap_strings_path){
-    std::ifstream base_file("./base/archipelago_items_base.string_table.xml");
+    std::ifstream base_file("../base/archipelago_items_base.string_table.xml");
     
     std::vector<std::string> file_content;
     std::string line;
@@ -94,7 +94,7 @@ void ModGenerator::APLootSetter(std::string ap_loot_path){
 
     if(ancestral || ancestral_shuffler || madman || collector || courtier){
         std::ofstream output_file(ap_loot_path);
-        std::ifstream base_file("./base/loot.json");
+        std::ifstream base_file("../base/loot.json");
         std::string line;
         while(getline(base_file,line)){
             if(line.contains("ancestral\"") && ancestral){line.replace(line.find("ancestral\""),10,"ap_ancestral\"");}
@@ -124,7 +124,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
 
     if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle || dd_trinket || crow){
         std::ofstream output_file(ap_plot_quest_path);
-        std::ifstream base_file("./base/quest.plot_quests.json");
+        std::ifstream base_file("../base/quest.plot_quests.json");
         std::string line;
         while(getline(base_file,line)){
             if(line.contains("\"rarity\": \"crow\"") && crow){line.replace(line.find("\"crow\""),6,"\"ap_crow\"");}
@@ -149,7 +149,7 @@ void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path
     bool ancestral=items.find("Find Ancestor's Pen")!=items.end();
     if(ancestral){
         std::ofstream output_file(ap_quest_generations_path);
-        std::ifstream base_file("./base/quest.generation.json");
+        std::ifstream base_file("../base/quest.generation.json");
         std::string line;
         while(getline(base_file,line)){
             if(line.contains("ancestral") && ancestral){line.replace(line.find("ancestral"),9,"ap_ancestral");}
@@ -169,11 +169,12 @@ void ModGenerator::Generate(std::string output_path){
     localization.append(output_path);
     localization.append("/localization");
 
-    const fs::path start = fs::current_path();
+    fs::current_path("../localization");
+    fs::path start = fs::current_path();
     std::cout<<start<<std::endl;
     
     fs::current_path(fs::path(output_path) / "localization");
-
+    std::cout<<fs::current_path()<<std::endl;
     std::string compile="wine ";
     compile.append(start / "localization.exe -prefix AP_Test");
     std::cout<<compile<<std::endl;
