@@ -1,0 +1,38 @@
+{
+   "rarities":
+   [
+        {
+            "id": "ap_darkest_dungeon",
+            "award_category": "dd"
+        },
+        {
+            "id": "ap_ancestral_shambler",
+            "award_category": "battle"
+        },
+
+        {
+            "id": "ap_ancestral",
+            "award_category": "universal"
+        },
+
+        {
+            "id": "ap_crow",
+            "award_category": "quest"
+        },
+
+        {
+            "id": "ap_courtier",
+            "award_category": "battle"
+        },
+
+        {
+            "id": "ap_collector",
+            "award_category": "battle"
+        },
+
+        {
+            "id": "ap_madman",
+            "award_category": "battle"
+        }
+   ]
+}

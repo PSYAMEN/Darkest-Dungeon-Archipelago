@@ -1,0 +1,460 @@
+{
+   "entries":
+   [
+      {
+         "id" : "ap_boss_crew",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_flesh",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_cannon",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_hag",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_necromancer",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_prophet",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_siren",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_tassle",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_boss_wilbur",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "trophy",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_bottle",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral_shambler",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_candle",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral_shambler",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_coat",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_handkerchief",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_lantern",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_map",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral_shambler",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_musket_ball",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : "weald"
+      },
+      {
+         "id" : "ap_ancestors_moustache_cream",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_pen",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_pistol",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_portrait",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_scroll",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral_shambler",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_signet_ring",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_ancestors_tentacle_idol",
+         "buffs" :
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_ancestral_shambler",
+         "price" : 50000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crow_wingfeather",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_crow",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crow_tailfeather",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_crow",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crow_talon",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_crow",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crow_eye",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_crow",
+         "price" : 1,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_madman_1",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_madman",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_madman_2",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_madman",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_madman_3",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_madman",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_collector_1",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_collector",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_collector_2",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_collector",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_collector_3",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_collector",
+         "price" : 15000,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_tempting_goblet",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_courtier",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_trinket",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_darkest_dungeon",
+         "price" : 1,
+         "limit" : 3,
+         "origin_dungeon" : ""
+      }
+   ]
+}
