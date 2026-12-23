@@ -13,14 +13,17 @@ Item ModGenerator::ParseLine(std::string line){
 
 std::string ModGenerator::ParseKey(std::string key){
     std::string newkey;
-    if(key.contains("Defeat") || key.contains("A Trampled Journal") || key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates") || key.contains("Talismant of the Flame") || key.contains("Darkest Dungeon Assault")){
+    if(key.contains("Defeat") || key.contains("A Trampled Journal") || key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates") || key.contains("Darkest Dungeon Assault")){
         return "no";
     }
-    if (key.contains("Upgrade")){
+    if(key.contains("Upgrade")){
         std::string newkey;
         int split=key.find(" -");
         newkey=key.substr(0,split);
         key=newkey;
+    }
+    if(key.contains("Talismant of the Flame")){
+        key=key.substr(0,27);
     }
     return key;
 }
@@ -111,6 +114,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool boss_wilbur=items.find("Find Wilbur's Flag")!=items.end();
     bool boss_flesh=items.find("Find Flesh's Heart")!=items.end();
     bool boss_tassle=items.find("Find Vvulf's Tassel")!=items.end();
+    bool dd_trinket=items.find("Find Talismant of the Flame")!=items.end();
 
     if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle){
         std::ofstream output_file(ap_plot_quest_path);
@@ -126,6 +130,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
             if(line.contains("boss_wilbur") && boss_wilbur){line.replace(line.find("boss_wilbur"),11,"ap_boss_wilbur");}
             if(line.contains("boss_flesh") && boss_flesh){line.replace(line.find("boss_flesh"),10,"ap_boss_flesh");}
             if(line.contains("boss_tassle") && boss_tassle){line.replace(line.find("boss_tassle"),11,"ap_boss_tassle");}
+            if(line.contains("\"id\": \"dd_trinket\"") && dd_trinket){line.replace(line.find("\"id\": \"dd_trinket\""),18,"\"id\": \"ap_dd_trinket\"");}
             output_file<<line<<std::endl;
         }
         output_file.close();
@@ -133,11 +138,23 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     }
 }
 void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path){
-
+    bool ancestral=items.find("Find Ancestor's Pen")!=items.end();
+    if(ancestral){
+        std::ofstream output_file(ap_quest_generations_path);
+        std::ifstream base_file("./base/quest.generation.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(line.contains("ancestral") && ancestral){line.replace(line.find("ancestral"),9,"ap_ancestral");}
+            output_file<<line<<std::endl;
+        }
+        output_file.close();
+        base_file.close();
+    }
 }
 
 void ModGenerator::Generate(std::string output_path){
     APStringsGenerate(output_path+"/localization/archipelago_items.string_table.xml");
     APLootSetter(output_path+"/loot/loot.json");
     APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
+    APQuestGenerationSetter(output_path+"/campaign/quest/quest.generation.json");
 };

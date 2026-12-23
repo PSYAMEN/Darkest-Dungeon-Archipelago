@@ -80,6 +80,8 @@ private:
         {"Find Junia's Head",68},
 
         {"Find Tempting Goblet",70},
+
+        {"Find Talismant of the Flame",72},
     };
 public:
     Item ParseLine(std::string line);

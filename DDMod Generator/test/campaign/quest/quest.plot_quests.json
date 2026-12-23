@@ -2358,7 +2358,7 @@
 								"amount": 18
 							},
 							"2": {
-								"id": "dd_trinket",
+								"id": "ap_dd_trinket",
 								"type": "trinket_unlock",
 								"amount": 3
 							}

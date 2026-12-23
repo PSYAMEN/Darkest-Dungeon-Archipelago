@@ -8855,6 +8855,19 @@
          "price" : 0,
          "limit" : 1,
          "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_trinket",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_darkest_dungeon",
+         "price" : 1,
+         "limit" : 3,
+         "origin_dungeon" : ""
       }
    ]
 }

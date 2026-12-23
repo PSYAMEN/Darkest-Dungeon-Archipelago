@@ -147,5 +147,9 @@
         <entry id="str_inventory_title_trinketap_collector_3"><![CDATA[Blacksmith (Weaponsmithing) - Upgrade]]></entry>
 
         <entry id="str_inventory_title_trinketap_tempting_goblet"><![CDATA[Lurien]]></entry>
+
+        <entry id="str_inventory_title_trinketap_dd_trinket"><![CDATA[1-Great_Slash
+2-Dream_Gate
+3-Tram_Pass]]></entry>
     </language>
 </root>
