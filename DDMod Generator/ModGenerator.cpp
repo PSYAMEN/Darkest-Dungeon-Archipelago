@@ -1,6 +1,10 @@
 #include "ModGenerator.hpp"
 
 #include <fstream>
+#include <cstdlib>
+#include <filesystem>
+
+namespace fs = std::filesystem;
 
 Item ModGenerator::ParseLine(std::string line){
     std::string original;
@@ -115,12 +119,15 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool boss_flesh=items.find("Find Flesh's Heart")!=items.end();
     bool boss_tassle=items.find("Find Vvulf's Tassel")!=items.end();
     bool dd_trinket=items.find("Find Talismant of the Flame")!=items.end();
+    bool crow=items.find("Find Distended Crowseye")!=items.end();
+ 
 
-    if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle){
+    if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle || dd_trinket || crow){
         std::ofstream output_file(ap_plot_quest_path);
         std::ifstream base_file("./base/quest.plot_quests.json");
         std::string line;
         while(getline(base_file,line)){
+            if(line.contains("\"rarity\": \"crow\"") && crow){line.replace(line.find("\"crow\""),6,"\"ap_crow\"");}
             if(line.contains("boss_crew") && boss_crew){line.replace(line.find("boss_crew"),9,"ap_boss_crew");}
             if(line.contains("boss_siren") && boss_siren){line.replace(line.find("boss_siren"),10,"ap_boss_siren");}
             if(line.contains("boss_cannon") && boss_cannon){line.replace(line.find("boss_cannon"),11,"ap_boss_cannon");}
@@ -131,7 +138,8 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
             if(line.contains("boss_flesh") && boss_flesh){line.replace(line.find("boss_flesh"),10,"ap_boss_flesh");}
             if(line.contains("boss_tassle") && boss_tassle){line.replace(line.find("boss_tassle"),11,"ap_boss_tassle");}
             if(line.contains("\"id\": \"dd_trinket\"") && dd_trinket){line.replace(line.find("\"id\": \"dd_trinket\""),18,"\"id\": \"ap_dd_trinket\"");}
-            output_file<<line<<std::endl;
+            if(line.contains("trinket_unlock") && dd_trinket){line.replace(line.find("trinket_unlock"),14,"trinket");}
+            output_file<<line<<std::endl;        
         }
         output_file.close();
         base_file.close();
@@ -157,4 +165,17 @@ void ModGenerator::Generate(std::string output_path){
     APLootSetter(output_path+"/loot/loot.json");
     APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
     APQuestGenerationSetter(output_path+"/campaign/quest/quest.generation.json");
+    std::string localization="cd ";
+    localization.append(output_path);
+    localization.append("/localization");
+
+    const fs::path start = fs::current_path();
+
+    fs::current_path(fs::path(output_path) / "localization");
+    std::system("wine ../../../_windows/win32/localization.exe -prefix AP_Test");
+
+    fs::current_path("..");
+    std::system("find . -type f ! -name modfiles.txt -printf '%P %s\\n' > modfiles.txt");
+
+    fs::current_path(start);
 };

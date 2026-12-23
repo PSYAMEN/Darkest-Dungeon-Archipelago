@@ -3,7 +3,7 @@
     <language id="english">
         <entry id="str_inventory_title_trinketap_boss_necromancer"><![CDATA[placeholder]]></entry>
         <entry id="str_inventory_title_trinketap_boss_prophet"><![CDATA[placeholder]]></entry>
-        <entry id="str_inventory_title_trinketap_boss_swine"><![CDATA[placeholder]]></entry>
+        <entry id="str_inventory_title_trinketap_boss_wilbur"><![CDATA[placeholder]]></entry>
         <entry id="str_inventory_title_trinketap_boss_flesh"><![CDATA[placeholder]]></entry>
         <entry id="str_inventory_title_trinketap_boss_hag"><![CDATA[placeholder]]></entry>
         <entry id="str_inventory_title_trinketap_boss_cannon"><![CDATA[placeholder]]></entry>
@@ -16,7 +16,7 @@
         <entry id="upgrade_tree_tooltip_description_tavern.brothel"><![CDATA[placeholder]]></entry>
 
         <entry id="upgrade_tree_tooltip_description_stage_coach.numrecruits"><![CDATA[placeholder]]></entry>
-        <entry id="upgrade_tree_tooltip_description_stage_coach.rosterize"><![CDATA[placeholder]]></entry>
+        <entry id="upgrade_tree_tooltip_description_stage_coach.rostersize"><![CDATA[placeholder]]></entry>
         <entry id="upgrade_tree_tooltip_description_stage_coach.upgraded_recruits"><![CDATA[placeholder]]></entry>
 
         <entry id="upgrade_tree_tooltip_description_nomad_wagon.cost"><![CDATA[placeholder]]></entry>
@@ -70,5 +70,13 @@
         <entry id="str_inventory_title_trinketap_tempting_goblet"><![CDATA[placeholder]]></entry>
 
         <entry id="str_inventory_title_trinketap_dd_trinket"><![CDATA[placeholder]]></entry>
+
+        <entry id="trinket_rarity_ap_madman"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_darkest_dungeon"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_collector"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_ancestral"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_ancestral_shambler"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_courtier"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_crow"><![CDATA[Archipelago]]></entry>
     </language>
 </root>

@@ -376,7 +376,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_necromancer",
+								"id": "boss_necromancer",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -446,7 +446,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_prophet",
+								"id": "boss_prophet",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -796,7 +796,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_hag",
+								"id": "boss_hag",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -866,7 +866,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_cannon",
+								"id": "boss_cannon",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -1216,7 +1216,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_wilbur",
+								"id": "boss_wilbur",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -1286,7 +1286,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_flesh",
+								"id": "boss_flesh",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -1616,7 +1616,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_siren",
+								"id": "boss_siren",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -1686,7 +1686,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "ap_boss_crew",
+								"id": "boss_crew",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -1748,7 +1748,7 @@
 						"system_config_type": "quest_rewards",
 						"items": {
 							"0": {
-								"id": "ap_boss_tassle",
+								"id": "boss_tassle",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -2358,7 +2358,7 @@
 								"amount": 18
 							},
 							"2": {
-								"id": "ap_dd_trinket",
+								"id": "dd_trinket",
 								"type": "trinket_unlock",
 								"amount": 3
 							}

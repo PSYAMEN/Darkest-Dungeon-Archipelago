@@ -151,5 +151,13 @@
         <entry id="str_inventory_title_trinketap_dd_trinket"><![CDATA[1-Great_Slash
 2-Dream_Gate
 3-Tram_Pass]]></entry>
+
+        <entry id="trinket_rarity_ap_madman"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_darkest_dungeon"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_collector"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_ancestral"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_ancestral_shambler"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_courtier"><![CDATA[Archipelago]]></entry>
+        <entry id="trinket_rarity_ap_crow"><![CDATA[Archipelago]]></entry>
     </language>
 </root>
