@@ -7,6 +7,7 @@ from .Items import ItemType, base_id, item_list, item_groups
 from .Locations import LocationType,location_list,location_groups
 from .Rules import DarkestRules
 from .Options import DarkestOptions, option_groups
+import os
 
 class DarkestItem(Item):
     game: str = "Darkest Dungeon"
@@ -67,7 +68,7 @@ class DarkestWorld(World):
         return DarkestItem(name, classification, item_id, self.player)
 
     def create_location(self,name: str,region: Region) -> DarkestLocation:
-        return DarkestLocation(self.player,name,None,region)
+        return DarkestLocation(self.player,name,self.location_name_to_id[name],region)
     
     def create_event(self, event: str):
         return DarkestItem(event, ItemClassification.progression_skip_balancing, None, self.player)
@@ -102,6 +103,8 @@ class DarkestWorld(World):
         self.multiworld.itempool += pool
 
         self.created_item_names = {i.name for i in pool}
+
+        self.generated_locations=[]
         ##ADD LOCATIONS
         region = Region("Menu", self.player, self.multiworld)
         for location in location_list: 
@@ -126,8 +129,10 @@ class DarkestWorld(World):
                         valid=True   
             if valid:
                 region.locations.append(self.create_location(location.name,region))
+                self.generated_locations.append(location.name)
         self.multiworld.regions.append(region)
 
+        
         if self.options.goal.value == 0:
             goal_names = ["Complete Darkest Dungeon Assault 4"]
         else:
@@ -189,3 +194,15 @@ class DarkestWorld(World):
     
     def interpret_slot_data(slot_data: Dict[str, Any]) -> Dict[str, Any]:
         return slot_data
+
+    def generate_output(self, output_directory: str):
+        replacements = []
+        for loc in self.multiworld.get_locations(self.player):
+            if loc.address is None:  # skip event locations
+                continue
+            replacements.append(f"{loc.name},{loc.item.name}")
+
+        base = self.multiworld.get_out_file_name_base(self.player)
+        path = os.path.join(output_directory, f"{base}.csv")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(replacements))
