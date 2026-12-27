@@ -3,6 +3,7 @@
 #include <fstream>
 #include <cstdlib>
 #include <filesystem>
+#include <set>
 
 namespace fs = std::filesystem;
 
@@ -17,7 +18,7 @@ Item ModGenerator::ParseLine(std::string line){
 
 std::string ModGenerator::ParseKey(std::string key){
     std::string newkey;
-    if(key.contains("Defeat") || key.contains("A Trampled Journal") || key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates") || key.contains("Darkest Dungeon Assault")){
+    if(key.contains("A Trampled Journal") || key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates")){
         return "no";
     }
     if(key.contains("Upgrade")){
@@ -52,9 +53,9 @@ ModGenerator::ModGenerator(std::string replacments_path){
             }
         }
     }
-    //for (auto i : items){
-    //    std::cout<<i.first<<std::endl;
-    //}
+    for (auto i : items){
+        std::cout<<i.first<<std::endl;
+    }
     content.close();
 }
 
@@ -108,6 +109,7 @@ void ModGenerator::APLootSetter(std::string ap_loot_path){
         base_file.close();
     }
 }
+
 void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool boss_crew=items.find("Find Crew's Bell")!=items.end();
     bool boss_siren=items.find("Find Siren's Conch")!=items.end();
@@ -120,29 +122,111 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool boss_tassle=items.find("Find Vvulf's Tassel")!=items.end();
     bool dd_trinket=items.find("Find Talismant of the Flame")!=items.end();
     bool crow=items.find("Find Distended Crowseye")!=items.end();
- 
+    bool vvulf=items.find("Defeat Vvulf")!=items.end();
 
-    if(boss_crew || boss_siren || boss_cannon || boss_hag || boss_necromancer || boss_prophet || boss_wilbur || boss_flesh || boss_tassle || dd_trinket || crow){
-        std::ofstream output_file(ap_plot_quest_path);
-        std::ifstream base_file("./base/quest.plot_quests.json");
-        std::string line;
-        while(getline(base_file,line)){
-            if(line.contains("\"rarity\": \"crow\"") && crow){line.replace(line.find("\"crow\""),6,"\"ap_crow\"");}
-            if(line.contains("boss_crew") && boss_crew){line.replace(line.find("boss_crew"),9,"ap_boss_crew");}
-            if(line.contains("boss_siren") && boss_siren){line.replace(line.find("boss_siren"),10,"ap_boss_siren");}
-            if(line.contains("boss_cannon") && boss_cannon){line.replace(line.find("boss_cannon"),11,"ap_boss_cannon");}
-            if(line.contains("boss_hag") && boss_hag){line.replace(line.find("boss_hag"),8,"ap_boss_hag");}
-            if(line.contains("boss_necromancer") && boss_necromancer){line.replace(line.find("boss_necromancer"),16,"ap_boss_necromancer");}
-            if(line.contains("boss_prophet") && boss_prophet){line.replace(line.find("boss_prophet"),12,"ap_boss_prophet");}
-            if(line.contains("boss_wilbur") && boss_wilbur){line.replace(line.find("boss_wilbur"),11,"ap_boss_wilbur");}
-            if(line.contains("boss_flesh") && boss_flesh){line.replace(line.find("boss_flesh"),10,"ap_boss_flesh");}
-            if(line.contains("boss_tassle") && boss_tassle){line.replace(line.find("boss_tassle"),11,"ap_boss_tassle");}
-            if(line.contains("\"id\": \"dd_trinket\"") && dd_trinket){line.replace(line.find("\"id\": \"dd_trinket\""),18,"\"id\": \"ap_dd_trinket\"");}
-            if(line.contains("trinket_unlock") && dd_trinket){line.replace(line.find("trinket_unlock"),14,"trinket");}
-            output_file<<line<<std::endl;        
+    // open = no gate: nothing to unlock, or its location is not in items
+    std::set<std::string> open;
+    if(items.find("Defeat Necromancer - 1")==items.end()){open.insert("plot_kill_necromancer_1");}
+    if(items.find("Defeat Necromancer - 2")==items.end()){open.insert("plot_kill_necromancer_2");}
+    if(items.find("Defeat Necromancer - 3")==items.end()){open.insert("plot_kill_necromancer_3");}
+    if(items.find("Defeat Prophet - 1")==items.end()){open.insert("plot_kill_prophet_1");}
+    if(items.find("Defeat Prophet - 2")==items.end()){open.insert("plot_kill_prophet_2");}
+    if(items.find("Defeat Prophet - 3")==items.end()){open.insert("plot_kill_prophet_3");}
+    if(items.find("Defeat Hag - 1")==items.end()){open.insert("plot_kill_hag_1");}
+    if(items.find("Defeat Hag - 2")==items.end()){open.insert("plot_kill_hag_2");}
+    if(items.find("Defeat Hag - 3")==items.end()){open.insert("plot_kill_hag_3");}
+    if(items.find("Defeat Pounder - 1")==items.end()){open.insert("plot_kill_brigand_cannon_1");}
+    if(items.find("Defeat Pounder - 2")==items.end()){open.insert("plot_kill_brigand_cannon_2");}
+    if(items.find("Defeat Pounder - 3")==items.end()){open.insert("plot_kill_brigand_cannon_3");}
+    if(items.find("Defeat Swine - 1")==items.end()){open.insert("plot_kill_swine_prince_1");}
+    if(items.find("Defeat Swine - 2")==items.end()){open.insert("plot_kill_swine_prince_2");}
+    if(items.find("Defeat Swine - 3")==items.end()){open.insert("plot_kill_swine_prince_3");}
+    if(items.find("Defeat Flesh - 1")==items.end()){open.insert("plot_kill_formless_flesh_1");}
+    if(items.find("Defeat Flesh - 2")==items.end()){open.insert("plot_kill_formless_flesh_2");}
+    if(items.find("Defeat Flesh - 3")==items.end()){open.insert("plot_kill_formless_flesh_3");}
+    if(items.find("Defeat Siren - 1")==items.end()){open.insert("plot_kill_siren_1");}
+    if(items.find("Defeat Siren - 2")==items.end()){open.insert("plot_kill_siren_2");}
+    if(items.find("Defeat Siren - 3")==items.end()){open.insert("plot_kill_siren_3");}
+    if(items.find("Defeat Crew - 1")==items.end()){open.insert("plot_kill_drowned_crew_1");}
+    if(items.find("Defeat Crew - 2")==items.end()){open.insert("plot_kill_drowned_crew_2");}
+    if(items.find("Defeat Crew - 3")==items.end()){open.insert("plot_kill_drowned_crew_3");}
+    if(items.find("Complete Darkest Dungeon Assault 1")==items.end()){open.insert("plot_darkest_dungeon_1");}
+    if(items.find("Complete Darkest Dungeon Assault 2")==items.end()){open.insert("plot_darkest_dungeon_2");}
+    if(items.find("Complete Darkest Dungeon Assault 3")==items.end()){open.insert("plot_darkest_dungeon_3");}
+    if(items.find("Complete Darkest Dungeon Assault 4")==items.end()){open.insert("plot_darkest_dungeon_4");}
+    if(!vvulf){open.insert("plot_town_invasion_0");}
+
+    // quest -> reward trinket, only when its location is in items
+    std::map<std::string,std::string> rewards;
+    struct Reward{std::string quest,location,trinket;};
+    const Reward bosses[]={
+        {"necromancer","Necromancer","necromancer"},{"prophet","Prophet","prophet"},
+        {"hag","Hag","hag"},{"brigand_cannon","Pounder","cannon"},
+        {"swine_prince","Swine","swine"},{"formless_flesh","Flesh","flesh"},
+        {"siren","Siren","siren"},{"drowned_crew","Crew","crew"},
+    };
+    for(const Reward& b:bosses){
+        for(int t=1;t<=3;t++){
+            std::string n=std::to_string(t);
+            if(items.find("Defeat "+b.location+" - "+n)!=items.end()){
+                rewards["plot_kill_"+b.quest+"_"+n]="ap_"+b.trinket+"_"+n;
+            }
         }
-        output_file.close();
-        base_file.close();
+    }
+    for(int t=1;t<=4;t++){
+        if(items.find("Complete Darkest Dungeon Assault "+std::to_string(t))!=items.end()){
+            rewards["plot_darkest_dungeon_"+std::to_string(t)]="ap_dd_"+std::to_string(t);
+        }
+    }
+    if(vvulf){rewards["plot_town_invasion_0"]="ap_plot_town_invasion_0";}
+    bool in_reward=false;
+    int depth=0,count=0;
+
+    std::ofstream output_file(ap_plot_quest_path);
+    std::ifstream base_file("./base/quest.plot_quests.json");
+    std::string line,id;
+    while(getline(base_file,line)){
+        if(line.contains("\"id\": \"plot_") || line.contains("\"id\": \"ap_plot_")){
+            std::size_t start=line.find('"',line.find(':'))+1;
+            id=line.substr(start,line.find('"',start)-start);
+        }
+        if(open.contains(id)){
+            std::string gate="\"ap_"+id+"\"",previous="\"\"";
+            if(id.contains("darkest_dungeon") && id.back()>'1'){previous="\""+id.substr(0,id.size()-1)+char(id.back()-1)+"\"";}
+            if(line.contains("\"plot_quest_dependency\"") && line.contains(gate)){line.replace(line.find(gate),gate.size(),previous);}
+            if(id!="plot_town_invasion_0" && line.contains("\"is_progression\": false")){line.replace(line.find("false"),5,"true");}
+        }
+        // enabled Darkest Dungeon missions: take them out of the story queue
+        if(id.starts_with("plot_darkest_dungeon_") && !open.contains(id) && line.contains("\"is_progression\": true")){
+            line.replace(line.find("true"),4,"false");
+        }
+
+        // gated bosses: only the credit should lock them, not the region level (ap_ gates stay at 8)
+        if(id.starts_with("plot_kill_") && !open.contains(id) && line.contains("\"dungeon_level\"")){line.replace(line.find(':'),std::string::npos,": 0,");}
+
+        if(line.contains("\"rarity\": \"crow\"") && crow){line.replace(line.find("\"crow\""),6,"\"ap_crow\"");}
+        if(line.contains("boss_crew") && boss_crew){line.replace(line.find("boss_crew"),9,"ap_boss_crew");}
+        if(line.contains("boss_siren") && boss_siren){line.replace(line.find("boss_siren"),10,"ap_boss_siren");}
+        if(line.contains("boss_cannon") && boss_cannon){line.replace(line.find("boss_cannon"),11,"ap_boss_cannon");}
+        if(line.contains("boss_hag") && boss_hag){line.replace(line.find("boss_hag"),8,"ap_boss_hag");}
+        if(line.contains("boss_necromancer") && boss_necromancer){line.replace(line.find("boss_necromancer"),16,"ap_boss_necromancer");}
+        if(line.contains("boss_prophet") && boss_prophet){line.replace(line.find("boss_prophet"),12,"ap_boss_prophet");}
+        if(line.contains("boss_wilbur") && boss_wilbur){line.replace(line.find("boss_wilbur"),11,"ap_boss_wilbur");}
+        if(line.contains("boss_flesh") && boss_flesh){line.replace(line.find("boss_flesh"),10,"ap_boss_flesh");}
+        if(line.contains("boss_tassle") && boss_tassle){line.replace(line.find("boss_tassle"),11,"ap_boss_tassle");}
+        if(line.contains("\"id\": \"dd_trinket\"") && dd_trinket){line.replace(line.find("\"id\": \"dd_trinket\""),18,"\"id\": \"ap_dd_trinket\"");}
+        if(line.contains("trinket_unlock") && dd_trinket){line.replace(line.find("trinket_unlock"),14,"trinket");}
+        // add the trinket as the last entry of completion_reward items
+        if(line.contains("\"completion_reward\"") && rewards.contains(id)){in_reward=true;depth=0;count=0;}
+        if(in_reward && (depth>0 || line.contains("\"items\": {"))){
+            if(depth==1 && line.contains("{")){count++;}
+            for(char c:line){depth+=(c=='{')-(c=='}');}
+            if(depth==0){
+                output_file<<",\""<<count<<"\": {\"id\": \""<<rewards[id]<<"\", \"type\": \"trinket\", \"amount\": 1}"<<std::endl;
+                in_reward=false;
+            }
+        }
+        output_file<<line<<std::endl;
     }
 }
 void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path){

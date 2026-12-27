@@ -33,6 +33,10 @@
         {
             "id": "ap_madman",
             "award_category": "battle"
+        },
+        {
+            "id": "ap_plot_reward",
+            "award_category": "universal"
         }
    ]
 }

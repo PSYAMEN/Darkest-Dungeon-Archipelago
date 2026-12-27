@@ -1,8 +1,8 @@
 project.xml 237
-trinkets/base.rarities.trinkets.json 2111
-trinkets/base.entries.trinkets.json 218914
-localization/archipelago_items.string_table.xml 7799
-localization/AP_Test_english.loc2 8489
+trinkets/ap.trinkets.json 16639
+trinkets/ap.rarities.trinkets.json 842
+localization/archipelago_items.string_table.xml 9783
+localization/AP_Test_english.loc2 9496
 panels/icons_equip/trinket/inv_trinket+ap_boss_necromancer.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_boss_cannon.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_ancestors_handkerchief.png 19135
@@ -46,7 +46,8 @@ panels/icons_equip/trinket/inv_trinket+ap_collector_3.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_madman_3.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_ancestors_moustache_cream.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_ancestors_signet_ring.png 19135
-campaign/quest/quest.plot_quests.json 65921
+dungeons/town/town.dungeon.json 94
+campaign/quest/quest.plot_quests.json 110431
 campaign/quest/quest.generation.json 63852
 preview_icon.png 3046084
 colors/base.colours.darkest 39811

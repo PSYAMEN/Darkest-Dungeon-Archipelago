@@ -455,6 +455,275 @@
          "price" : 1,
          "limit" : 3,
          "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_prophet_1",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_prophet_2",
+         "buffs" : 
+         [
+         ],
+         "hero_class_requirements":
+         [
+         ],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_prophet_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_necromancer_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_necromancer_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_necromancer_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_flesh_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_flesh_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_flesh_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_swine_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_swine_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_swine_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_hag_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_hag_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_hag_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_cannon_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_cannon_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_cannon_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_siren_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_siren_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_siren_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crew_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crew_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_crew_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_1",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_2",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_3",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_dd_4",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
+      },
+      {
+         "id" : "ap_plot_town_invasion_0",
+         "buffs" :[],
+         "hero_class_requirements":[],
+         "rarity" : "ap_plot_reward",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : ""
       }
    ]
 }

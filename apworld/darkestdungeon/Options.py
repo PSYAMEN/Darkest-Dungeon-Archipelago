@@ -65,7 +65,7 @@ class Building(OptionSet):
 
 class Bosses(OptionSet):
     """
-    What building upgrades will be randomised
+    What bosses upgrades will be randomised
     """
     display_name = "Buildings"
     valid_keys = {

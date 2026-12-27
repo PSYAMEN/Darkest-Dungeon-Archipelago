@@ -68,6 +68,53 @@
 			}
 		},
 		{
+			"id": "ap_plot_kill_necromancer_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			}
+		},
+		{
 			"id": "plot_kill_necromancer_1",
 			"has_achievement": true,
 			"dungeon_level": 2,
@@ -113,6 +160,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_prophet_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -205,6 +300,54 @@
 			"additional_provisions": {
 				"system_config_type": "quest_provision",
 				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_necromancer_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
 			}
 		},
 		{
@@ -265,6 +408,54 @@
 			"upgrade_tags_to_remove_on_failure": [],
 			"roster_buffs_to_apply_on_failure": [],
 			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_prophet_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
 			"party_quirks_to_apply_on_completion": [],
 			"party_quirks_to_apply_on_failure": [],
 			"trinket_retention_minimum_rarity": "",
@@ -345,6 +536,54 @@
 			"additional_provisions": {
 				"system_config_type": "quest_provision",
 				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_necromancer_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
 			}
 		},
 		{
@@ -376,7 +615,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_necromancer",
+								"id": "ap_boss_necromancer",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -393,6 +632,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_prophet_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "crypts",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -446,7 +733,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_prophet",
+								"id": "ap_boss_prophet",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -463,6 +750,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_hag_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -555,6 +890,54 @@
 			"additional_provisions": {
 				"system_config_type": "quest_provision",
 				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_brigand_cannon_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
 			}
 		},
 		{
@@ -590,6 +973,7 @@
 								"type": "heirloom",
 								"amount": 4
 							}
+,"3": {"id": "ap_cannon_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -600,9 +984,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_brigand_cannon_1"
+		},
+		{
+			"id": "ap_plot_kill_hag_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -695,6 +1127,54 @@
 			"additional_provisions": {
 				"system_config_type": "quest_provision",
 				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_brigand_cannon_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
 			}
 		},
 		{
@@ -730,6 +1210,7 @@
 								"type": "heirloom",
 								"amount": 5
 							}
+,"3": {"id": "ap_cannon_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -740,9 +1221,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_brigand_cannon_2"
+		},
+		{
+			"id": "ap_plot_kill_hag_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -796,7 +1325,7 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_hag",
+								"id": "ap_boss_hag",
 								"type": "trinket",
 								"amount": 1
 							}
@@ -813,6 +1342,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_brigand_cannon_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "weald",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -866,10 +1443,11 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_cannon",
+								"id": "ap_boss_cannon",
 								"type": "trinket",
 								"amount": 1
 							}
+,"3": {"id": "ap_cannon_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -880,9 +1458,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_brigand_cannon_3"
+		},
+		{
+			"id": "ap_plot_kill_swine_prince_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -940,6 +1566,7 @@
 								"type": "heirloom",
 								"amount": 4
 							}
+,"3": {"id": "ap_swine_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -953,6 +1580,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_formless_flesh_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1010,6 +1685,7 @@
 								"type": "heirloom",
 								"amount": 4
 							}
+,"3": {"id": "ap_flesh_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1023,6 +1699,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_swine_prince_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1080,6 +1804,7 @@
 								"type": "heirloom",
 								"amount": 5
 							}
+,"3": {"id": "ap_swine_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1090,9 +1815,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_swine_prince_2"
+		},
+		{
+			"id": "ap_plot_kill_formless_flesh_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1150,6 +1923,7 @@
 								"type": "heirloom",
 								"amount": 5
 							}
+,"3": {"id": "ap_flesh_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1160,9 +1934,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_formless_flesh_2"
+		},
+		{
+			"id": "ap_plot_kill_swine_prince_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1216,10 +2038,11 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_wilbur",
+								"id": "ap_boss_wilbur",
 								"type": "trinket",
 								"amount": 1
 							}
+,"3": {"id": "ap_swine_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1230,9 +2053,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_swine_prince_3"
+		},
+		{
+			"id": "ap_plot_kill_formless_flesh_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "warrens",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1286,10 +2157,11 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_flesh",
+								"id": "ap_boss_flesh",
 								"type": "trinket",
 								"amount": 1
 							}
+,"3": {"id": "ap_flesh_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1300,9 +2172,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_formless_flesh_3"
+		},
+		{
+			"id": "ap_plot_kill_siren_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1355,6 +2275,7 @@
 								"type": "heirloom",
 								"amount": 12
 							}
+,"2": {"id": "ap_siren_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1368,6 +2289,54 @@
 			"is_progression": true,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": ""
+		},
+		{
+			"id": "ap_plot_kill_drowned_crew_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 1,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1420,6 +2389,7 @@
 								"type": "heirloom",
 								"amount": 12
 							}
+,"2": {"id": "ap_crew_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1430,9 +2400,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_drowned_crew_1"
+		},
+		{
+			"id": "ap_plot_kill_siren_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1485,6 +2503,7 @@
 								"type": "heirloom",
 								"amount": 18
 							}
+,"2": {"id": "ap_siren_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1495,9 +2514,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_siren_2"
+		},
+		{
+			"id": "ap_plot_kill_drowned_crew_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 3,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1550,6 +2617,7 @@
 								"type": "heirloom",
 								"amount": 18
 							}
+,"2": {"id": "ap_crew_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1560,9 +2628,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_drowned_crew_2"
+		},
+		{
+			"id": "ap_plot_kill_siren_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1616,10 +2732,11 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_siren",
+								"id": "ap_boss_siren",
 								"type": "trinket",
 								"amount": 1
 							}
+,"3": {"id": "ap_siren_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1630,9 +2747,57 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 0,
+			"is_surprise_enabled": true,
+			"is_scouting_enabled": true,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_siren_3"
+		},
+		{
+			"id": "ap_plot_kill_drowned_crew_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "cove",
+				"difficulty": 5,
+				"length": 2,
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
 			"completion_dungeon_xp": false,
 			"is_town_progression_goals_enabled": true,
 			"can_retreat": true,
@@ -1686,10 +2851,11 @@
 								"amount": 30
 							},
 							"2": {
-								"id": "boss_crew",
+								"id": "ap_boss_crew",
 								"type": "trinket",
 								"amount": 1
 							}
+,"3": {"id": "ap_crew_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1700,7 +2866,7 @@
 					"amount": 1
 				}
 			],
-			"is_progression": true,
+			"is_progression": false,
 			"is_repeatable": false,
 			"has_statue_contents": true,
 			"completion_dungeon_xp": false,
@@ -1712,6 +2878,65 @@
 			"is_scouting_enabled": true,
 			"is_roster_stress_cleared_on_completion": false,
 			"roster_buff_on_failure_minimum_party_resolve_level": 0,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_kill_drowned_crew_3"
+		},
+		{
+			"id": "ap_plot_town_invasion_0",
+			"plot_quest_dependency": "",
+			"has_achievement": true,
+			"dungeon_level": 0,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "town",
+				"difficulty": 6,
+				"length": 1,
+				"map_name": "town_invasion_0",
+				"goal_ids": [
+					"kill_brigand_sapper_D"
+				],
+				"completion_reward": {
+					"resolve_xp": 16,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {
+							"0": {
+								"id": "ap_boss_tassle",
+								"type": "trinket",
+								"amount": 1
+							}
+						}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"is_generated_by_event": true,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 1,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": false,
+			"roster_buff_on_failure_minimum_party_resolve_level": 5,
 			"upgrade_tags_to_remove_on_ignore": [],
 			"upgrade_tags_to_remove_on_failure": [],
 			"roster_buffs_to_apply_on_failure": [],
@@ -1748,10 +2973,11 @@
 						"system_config_type": "quest_rewards",
 						"items": {
 							"0": {
-								"id": "boss_tassle",
+								"id": "ap_boss_tassle",
 								"type": "trinket",
 								"amount": 1
 							}
+,"1": {"id": "ap_plot_town_invasion_0", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -1770,12 +2996,7 @@
 			"is_scouting_enabled": false,
 			"is_roster_stress_cleared_on_completion": false,
 			"roster_buff_on_failure_minimum_party_resolve_level": 5,
-			"upgrade_tags_to_remove_on_ignore": [
-				{
-					"upgrade_tag": "building",
-					"amount": 3
-				}
-			],
+			"upgrade_tags_to_remove_on_ignore": [],
 			"upgrade_tags_to_remove_on_failure": [],
 			"roster_buffs_to_apply_on_failure": [],
 			"party_quirks_to_apply_on_completion": [],
@@ -2214,7 +3435,7 @@
 			},
 			"additional_trinket_completion_rewards": [
 				{
-					"rarity": "crow",
+					"rarity": "ap_crow",
 					"amount": 1
 				}
 			],
@@ -2329,6 +3550,56 @@
 			}
 		},
 		{
+			"id": "ap_plot_darkest_dungeon_1",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "darkestdungeon",
+				"difficulty": 6,
+				"length": 2,
+				"map_name": "DD_map1",
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 1,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": true,
+			"roster_buff_on_failure_minimum_party_resolve_level": 5,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [
+				"darkest_dungeon_failure_roster_resolve_xp"
+			],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			}
+		},
+		{
 			"id": "plot_darkest_dungeon_1",
 			"has_achievement": true,
 			"dungeon_level": 0,
@@ -2358,10 +3629,11 @@
 								"amount": 18
 							},
 							"2": {
-								"id": "dd_trinket",
-								"type": "trinket_unlock",
+								"id": "ap_dd_trinket",
+								"type": "trinket",
 								"amount": 3
 							}
+,"3": {"id": "ap_dd_1", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -2399,11 +3671,62 @@
 			"additional_provisions": {
 				"system_config_type": "quest_provision",
 				"items": {}
+			},
+			"plot_quest_dependency": "ap_plot_darkest_dungeon_1"
+		},
+		{
+			"id": "ap_plot_darkest_dungeon_2",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "inventory_activate",
+				"dungeon": "darkestdungeon",
+				"difficulty": 6,
+				"length": 3,
+				"map_name": "DD_map2",
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 1,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": true,
+			"roster_buff_on_failure_minimum_party_resolve_level": 5,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [
+				"darkest_dungeon_failure_roster_resolve_xp"
+			],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
 			}
 		},
 		{
 			"id": "plot_darkest_dungeon_2",
-			"plot_quest_dependency": "plot_darkest_dungeon_1",
+			"plot_quest_dependency": "ap_plot_darkest_dungeon_2",
 			"has_achievement": true,
 			"dungeon_level": 0,
 			"quest": {
@@ -2431,6 +3754,7 @@
 								"type": "heirloom",
 								"amount": 18
 							}
+,"2": {"id": "ap_dd_2", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -2476,8 +3800,58 @@
 			}
 		},
 		{
+			"id": "ap_plot_darkest_dungeon_3",
+			"has_achievement": false,
+			"dungeon_level": 8,
+			"quest": {
+				"is_plot_quest": true,
+				"type": "activate",
+				"dungeon": "darkestdungeon",
+				"difficulty": 6,
+				"length": 4,
+				"map_name": "DD_map3",
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": true,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 1,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": true,
+			"roster_buff_on_failure_minimum_party_resolve_level": 5,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [
+				"darkest_dungeon_failure_roster_resolve_xp"
+			],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			}
+		},
+		{
 			"id": "plot_darkest_dungeon_3",
-			"plot_quest_dependency": "plot_darkest_dungeon_2",
+			"plot_quest_dependency": "ap_plot_darkest_dungeon_3",
 			"has_achievement": true,
 			"dungeon_level": 0,
 			"quest": {
@@ -2505,6 +3879,7 @@
 								"type": "heirloom",
 								"amount": 18
 							}
+,"2": {"id": "ap_dd_3", "type": "trinket", "amount": 1}
 						}
 					}
 				}
@@ -2545,19 +3920,70 @@
 			}
 		},
 		{
-			"id": "plot_darkest_dungeon_4",
-			"plot_quest_dependency": "plot_darkest_dungeon_3",
-			"has_achievement": true,
-            "dungeon_level": 0,
-            "post_raid_video" : "epilog",
+			"id": "ap_plot_darkest_dungeon_4",
+			"has_achievement": false,
+			"dungeon_level": 8,
 			"quest": {
 				"is_plot_quest": true,
 				"type": "kill_boss",
 				"dungeon": "darkestdungeon",
 				"difficulty": 6,
 				"length": 1,
-                "map_name": "DD_map4",
-                "torch_setting" : "dd4",
+				"map_name": "DD_map4",
+				"torch_setting": "dd4",
+				"goal_ids": [],
+				"completion_reward": {
+					"resolve_xp": 0,
+					"items_definition": {
+						"system_config_type": "quest_rewards",
+						"items": {}
+					}
+				}
+			},
+			"additional_trinket_completion_rewards": [],
+			"is_progression": false,
+			"is_repeatable": false,
+			"has_statue_contents": false,
+			"completion_dungeon_xp": false,
+			"is_town_progression_goals_enabled": true,
+			"can_retreat": false,
+			"retreat_always_from_raid": false,
+			"retreat_party_kill_count": 1,
+			"is_surprise_enabled": false,
+			"is_scouting_enabled": false,
+			"is_roster_stress_cleared_on_completion": true,
+			"roster_buff_on_failure_minimum_party_resolve_level": 5,
+			"upgrade_tags_to_remove_on_ignore": [],
+			"upgrade_tags_to_remove_on_failure": [],
+			"roster_buffs_to_apply_on_failure": [
+				"darkest_dungeon_failure_roster_resolve_xp"
+			],
+			"party_quirks_to_apply_on_completion": [],
+			"party_quirks_to_apply_on_failure": [],
+			"trinket_retention_minimum_rarity": "",
+			"trinket_retention_count": 0,
+			"has_quest_select_warnings": true,
+			"has_provision_warnings": true,
+			"suggested_trinkets": [],
+			"additional_provisions": {
+				"system_config_type": "quest_provision",
+				"items": {}
+			}
+		},
+		{
+			"id": "plot_darkest_dungeon_4",
+			"plot_quest_dependency": "ap_plot_darkest_dungeon_4",
+			"has_achievement": true,
+			"dungeon_level": 0,
+			"post_raid_video": "epilog",
+			"quest": {
+				"is_plot_quest": true,
+				"type": "kill_boss",
+				"dungeon": "darkestdungeon",
+				"difficulty": 6,
+				"length": 1,
+				"map_name": "DD_map4",
+				"torch_setting": "dd4",
 				"goal_ids": [
 					"kill_ancestor_heart_D"
 				],
@@ -2576,6 +4002,7 @@
 								"type": "heirloom",
 								"amount": 18
 							}
+,"2": {"id": "ap_dd_4", "type": "trinket", "amount": 1}
 						}
 					}
 				}
