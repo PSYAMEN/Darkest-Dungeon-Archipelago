@@ -1,0 +1,1837 @@
+{
+  "base_root": {
+    "achievements": {
+      "has_dlc_445700": {
+        "awarded": false,
+        "completed": true,
+        "id": "has_dlc_445700",
+        "rtti": -723492805
+      },
+      "plot_kill_swine_prince_1": {
+        "awarded": false,
+        "completed": true,
+        "id": "plot_kill_swine_prince_1",
+        "rtti": 196099018
+      },
+      "plot_tutorial_crypts": {
+        "awarded": false,
+        "completed": true,
+        "id": "plot_tutorial_crypts",
+        "rtti": 196099018
+      }
+    },
+    "completed_plot_quests_data": {
+      "0": {
+        "heroes": {
+          "0": {
+            "guid": 1,
+            "last_blow": false,
+            "survived": true
+          },
+          "1": {
+            "guid": 2,
+            "last_blow": false,
+            "survived": true
+          },
+          "2": {
+            "guid": 7,
+            "last_blow": false,
+            "survived": true
+          },
+          "3": {
+            "guid": 8,
+            "last_blow": false,
+            "survived": true
+          }
+        },
+        "plot_quest_id": -853023629
+      },
+      "1": {
+        "heroes": {},
+        "plot_quest_id": -853023629
+      },
+      "10": {
+        "heroes": {},
+        "plot_quest_id": -2029491964
+      },
+      "11": {
+        "heroes": {},
+        "plot_quest_id": -2029491963
+      },
+      "12": {
+        "heroes": {},
+        "plot_quest_id": -2029491962
+      },
+      "2": {
+        "heroes": {},
+        "plot_quest_id": -990732052
+      },
+      "3": {
+        "heroes": {},
+        "plot_quest_id": -2029491964
+      },
+      "4": {
+        "heroes": {},
+        "plot_quest_id": -2029491965
+      },
+      "5": {
+        "heroes": {},
+        "plot_quest_id": 1144361513
+      },
+      "6": {
+        "heroes": {},
+        "plot_quest_id": 1144361514
+      },
+      "7": {
+        "heroes": {},
+        "plot_quest_id": -853023629
+      },
+      "8": {
+        "heroes": {},
+        "plot_quest_id": -853023628
+      },
+      "9": {
+        "heroes": {},
+        "plot_quest_id": -853023627
+      }
+    },
+    "dungeon": {
+      "cove": {
+        "xp": 2
+      },
+      "crypts": {
+        "xp": 7
+      },
+      "warrens": {
+        "xp": 7
+      },
+      "weald": {
+        "xp": 12
+      }
+    },
+    "flashback_completion_counts": {},
+    "infestation": {
+      "number_of_weeks_left_in_sequence_element": 0,
+      "number_of_weeks_total_in_sequence_element": 0,
+      "rng_seed": 883147244,
+      "sequence_element_id": 0
+    },
+    "last_quest_played_id": 0,
+    "last_quest_played_successfully": false,
+    "last_quest_played_xp": 0,
+    "last_raid_quest_id": -1545023531,
+    "last_raid_success": true,
+    "last_raid_was_a_plot_quest": false,
+    "real_achievements": {
+      "abandon_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "abandon_quest",
+        "rtti": 186376892
+      },
+      "abbey_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "abbey_treatment",
+        "rtti": -1283926094
+      },
+      "abbey_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "abbey_upgraded",
+        "rtti": -1858427467
+      },
+      "all_regions": {
+        "awarded": false,
+        "completed": true,
+        "id": "all_regions",
+        "rtti": 186376892
+      },
+      "ancestors_trinkets": {
+        "awarded": false,
+        "completed": true,
+        "id": "ancestors_trinkets",
+        "rtti": 1232432132
+      },
+      "ashes_to_ashes": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "ashes_to_ashes",
+        "rtti": 1935132924
+      },
+      "beast_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 100
+          }
+        },
+        "id": "beast_100",
+        "rtti": 1935132924
+      },
+      "blacksmith_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "blacksmith_upgraded",
+        "rtti": -1858427467
+      },
+      "blinders_lifted": {
+        "awarded": false,
+        "completed": false,
+        "id": "blinders_lifted",
+        "rtti": 36236949
+      },
+      "blue_skies_ahead": {
+        "awarded": false,
+        "completed": false,
+        "id": "blue_skies_ahead",
+        "rtti": -68628877
+      },
+      "build_a_district_building": {
+        "awarded": false,
+        "completed": true,
+        "id": "build_a_district_building",
+        "rtti": -538749217
+      },
+      "build_the_red_hook": {
+        "awarded": false,
+        "completed": false,
+        "id": "build_the_red_hook",
+        "rtti": -538749217
+      },
+      "build_windmill": {
+        "awarded": false,
+        "completed": false,
+        "id": "build_windmill",
+        "rtti": -538749217
+      },
+      "burnout": {
+        "awarded": false,
+        "completed": false,
+        "id": "burnout",
+        "rtti": 2130327422
+      },
+      "caretaker_goals_complete": {
+        "awarded": false,
+        "completed": true,
+        "id": "caretaker_goals_complete",
+        "rtti": 659234388
+      },
+      "collect_the_invitation": {
+        "awarded": false,
+        "completed": false,
+        "id": "collect_the_invitation",
+        "rtti": 2100260282
+      },
+      "collect_trinket_set": {
+        "awarded": false,
+        "completed": false,
+        "id": "collect_trinket_set",
+        "rtti": 19766818
+      },
+      "cooked_to_perfection": {
+        "awarded": false,
+        "completed": false,
+        "id": "cooked_to_perfection",
+        "rtti": 251996613
+      },
+      "darkest_dungeon_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "death_to_maggot": {
+        "awarded": false,
+        "completed": false,
+        "id": "death_to_maggot",
+        "rtti": 2130327422
+      },
+      "death_to_wilbur": {
+        "awarded": false,
+        "completed": true,
+        "id": "death_to_wilbur",
+        "rtti": 2130327422
+      },
+      "deaths_door_survived_5_attacks": {
+        "awarded": false,
+        "completed": true,
+        "id": "deaths_door_survived_5_attacks",
+        "rtti": 385319812
+      },
+      "defeat_sleeper": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_sleeper",
+        "rtti": 1935132924
+      },
+      "defeat_the_brigand_vulf": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_the_brigand_vulf",
+        "rtti": 1935132924
+      },
+      "defeat_thing_from_stars": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_thing_from_stars",
+        "rtti": 1935132924
+      },
+      "dismas_and_reynauld_completed": {
+        "awarded": false,
+        "completed": false,
+        "id": "dismas_and_reynauld_completed",
+        "rtti": -1177397251
+      },
+      "dueling_duo": {
+        "awarded": false,
+        "completed": false,
+        "id": "dueling_duo",
+        "rtti": -345631331
+      },
+      "eldritch_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 71
+          }
+        },
+        "id": "eldritch_100",
+        "rtti": 1935132924
+      },
+      "entire_roster_has_curse": {
+        "awarded": false,
+        "completed": false,
+        "id": "entire_roster_has_curse",
+        "rtti": -1150347836
+      },
+      "faced_worse": {
+        "awarded": false,
+        "completed": false,
+        "id": "faced_worse",
+        "rtti": -1040457344
+      },
+      "first_boss": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_boss",
+        "rtti": 186376892
+      },
+      "first_boss_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "first_heart_attack_death": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_heart_attack_death",
+        "rtti": 2130327422
+      },
+      "first_hunger_death": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_hunger_death",
+        "rtti": 2130327422
+      },
+      "first_obstacle_death": {
+        "awarded": false,
+        "completed": false,
+        "id": "first_obstacle_death",
+        "rtti": 2130327422
+      },
+      "first_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "first_trap_death": {
+        "awarded": false,
+        "completed": false,
+        "id": "first_trap_death",
+        "rtti": 2130327422
+      },
+      "first_victory": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_victory",
+        "rtti": 186376892
+      },
+      "four_afflicted": {
+        "awarded": false,
+        "completed": true,
+        "id": "four_afflicted",
+        "rtti": 186376892
+      },
+      "four_hero_dodge_miller": {
+        "awarded": false,
+        "completed": false,
+        "id": "four_hero_dodge_miller",
+        "rtti": -221196487
+      },
+      "four_hero_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "four_hero_level_6",
+        "rtti": -1248262911
+      },
+      "game_complete": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete",
+        "rtti": 659234388
+      },
+      "game_complete_in_75_weeks": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_in_75_weeks",
+        "rtti": 659234388
+      },
+      "game_complete_ng": {
+        "awarded": false,
+        "completed": false,
+        "id": "game_complete_ng",
+        "rtti": 659234388
+      },
+      "game_complete_on_default": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_on_default",
+        "rtti": 659234388
+      },
+      "game_complete_radiant": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_radiant",
+        "rtti": 659234388
+      },
+      "get_crimson_curse": {
+        "awarded": false,
+        "completed": true,
+        "id": "get_crimson_curse",
+        "rtti": -1150347836
+      },
+      "get_crimson_curse_via_contagion": {
+        "awarded": false,
+        "completed": false,
+        "id": "get_crimson_curse_via_contagion",
+        "rtti": -1150347836
+      },
+      "guild_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "guild_upgraded",
+        "rtti": -1858427467
+      },
+      "hero_4_skill_upgrade": {
+        "awarded": false,
+        "completed": true,
+        "id": "hero_4_skill_upgrade",
+        "rtti": -1858427467
+      },
+      "hero_dismissed": {
+        "awarded": false,
+        "completed": true,
+        "id": "hero_dismissed",
+        "rtti": 1216605900
+      },
+      "hollow_reckoning": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "hollow_reckoning",
+        "rtti": 1935132924
+      },
+      "human_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 100
+          }
+        },
+        "id": "human_100",
+        "rtti": 1935132924
+      },
+      "kill_50": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_50",
+        "rtti": -667574475
+      },
+      "kill_all_bosses": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_all_bosses",
+        "rtti": 659234388
+      },
+      "kill_an_ally_through_curse": {
+        "awarded": false,
+        "completed": false,
+        "id": "kill_an_ally_through_curse",
+        "rtti": 2130327422
+      },
+      "kill_boss_with_four_afflicted": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_boss_with_four_afflicted",
+        "rtti": 186376892
+      },
+      "kill_boss_with_one_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_boss_with_one_hero",
+        "rtti": 186376892
+      },
+      "lining_pocket": {
+        "awarded": false,
+        "completed": false,
+        "id": "lining_pocket",
+        "rtti": -978241076
+      },
+      "long_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "long_quest",
+        "rtti": 186376892
+      },
+      "lose_a_cursed_hero": {
+        "awarded": false,
+        "completed": false,
+        "id": "lose_a_cursed_hero",
+        "rtti": 2130327422
+      },
+      "lose_level_6_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "lose_level_6_hero",
+        "rtti": 2130327422
+      },
+      "lost_first_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "lost_first_hero",
+        "rtti": 2130327422
+      },
+      "lost_in_dust": {
+        "awarded": false,
+        "completed": false,
+        "id": "lost_in_dust",
+        "rtti": -1759256666
+      },
+      "medium_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "medium_quest",
+        "rtti": 186376892
+      },
+      "merciful_act": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "merciful_act",
+        "rtti": 1935132924
+      },
+      "mouth_of_madness": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "mouth_of_madness",
+        "rtti": 1935132924
+      },
+      "one_hero_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "one_hero_level_6",
+        "rtti": -1248262911
+      },
+      "one_of_each_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "one_of_each_hero",
+        "rtti": 1830069032
+      },
+      "pavlovian": {
+        "awarded": false,
+        "completed": false,
+        "id": "pavlovian",
+        "rtti": 1407869687,
+        "trinket_triggers": 0
+      },
+      "pipe_dream": {
+        "awarded": false,
+        "completed": false,
+        "id": "pipe_dream",
+        "rtti": 2130327422
+      },
+      "plowshares_to_swords": {
+        "awarded": false,
+        "completed": false,
+        "id": "plowshares_to_swords",
+        "rtti": 1482567569
+      },
+      "quest_20k_gold": {
+        "awarded": false,
+        "completed": true,
+        "id": "quest_20k_gold",
+        "rtti": -978241076
+      },
+      "quest_30_heirloom": {
+        "awarded": false,
+        "completed": true,
+        "id": "quest_30_heirloom",
+        "rtti": -978241076
+      },
+      "quirk_lock": {
+        "awarded": false,
+        "completed": true,
+        "id": "quirk_lock",
+        "rtti": -1283926094
+      },
+      "quirk_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "quirk_treatment",
+        "rtti": -1283926094
+      },
+      "rainbows_end": {
+        "awarded": false,
+        "completed": false,
+        "id": "rainbows_end",
+        "rtti": 2130327422
+      },
+      "recruit_a_flagellant": {
+        "awarded": false,
+        "completed": true,
+        "id": "recruit_a_flagellant",
+        "rtti": -1508160077
+      },
+      "rescue_a_prisoner": {
+        "awarded": false,
+        "completed": false,
+        "id": "rescue_a_prisoner",
+        "rtti": -1616639698
+      },
+      "revenant_riposte": {
+        "awarded": false,
+        "completed": false,
+        "id": "revenant_riposte",
+        "rtti": -152642956
+      },
+      "rogues_gallery": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          },
+          "2": {
+            "enemies_killed": 0
+          },
+          "3": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "rogues_gallery",
+        "rtti": 1935132924
+      },
+      "shards_well_spent": {
+        "awarded": false,
+        "completed": false,
+        "id": "shards_well_spent",
+        "rtti": -730129562
+      },
+      "single_camping_skill": {
+        "awarded": false,
+        "completed": true,
+        "id": "single_camping_skill",
+        "rtti": -1858427467
+      },
+      "single_combat_skill": {
+        "awarded": false,
+        "completed": true,
+        "id": "single_combat_skill",
+        "rtti": -1858427467
+      },
+      "slay_4_champions": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          },
+          "2": {
+            "enemies_killed": 0
+          },
+          "3": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_4_champions",
+        "rtti": 1935132924
+      },
+      "slay_a_crow": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_a_crow",
+        "rtti": 1935132924
+      },
+      "slay_a_shambler": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 1
+          }
+        },
+        "id": "slay_a_shambler",
+        "rtti": 1935132924
+      },
+      "slay_a_squiffy_with_jester": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_a_squiffy_with_jester",
+        "rtti": 1935132924
+      },
+      "slay_the_baron": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_baron",
+        "rtti": 1935132924
+      },
+      "slay_the_countess": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_countess",
+        "rtti": 1935132924
+      },
+      "slay_the_fanatic": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_fanatic",
+        "rtti": 1935132924
+      },
+      "slay_the_viscount": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_viscount",
+        "rtti": 1935132924
+      },
+      "start_dd_heroes_level_0": {
+        "awarded": false,
+        "completed": true,
+        "id": "start_dd_heroes_level_0",
+        "rtti": -1177397251
+      },
+      "start_quest_heroes_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "start_quest_heroes_level_6",
+        "rtti": -1177397251
+      },
+      "taste_of_madness": {
+        "awarded": false,
+        "completed": true,
+        "id": "taste_of_madness",
+        "rtti": 186376892
+      },
+      "tavern_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "tavern_treatment",
+        "rtti": -1283926094
+      },
+      "tavern_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "tavern_upgraded",
+        "rtti": -1858427467
+      },
+      "ten_victories": {
+        "awarded": false,
+        "completed": true,
+        "id": "ten_victories",
+        "rtti": 186376892
+      },
+      "the_perfection": {
+        "awarded": false,
+        "completed": false,
+        "id": "the_perfection",
+        "rtti": 1138779293
+      },
+      "this_is_nothing": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "this_is_nothing",
+        "rtti": 1935132924
+      },
+      "total_enemies": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 347
+          }
+        },
+        "id": "total_enemies",
+        "rtti": 1935132924
+      },
+      "town_fully_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "town_fully_upgraded",
+        "rtti": -1858427467
+      },
+      "twenty_five_victories": {
+        "awarded": false,
+        "completed": true,
+        "id": "twenty_five_victories",
+        "rtti": 186376892
+      },
+      "unholy_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 54
+          }
+        },
+        "id": "unholy_100",
+        "rtti": 1935132924
+      },
+      "visit_graveyard": {
+        "awarded": false,
+        "completed": true,
+        "id": "visit_graveyard",
+        "rtti": 162787250
+      },
+      "walk_500": {
+        "awarded": false,
+        "completed": true,
+        "id": "walk_500",
+        "rtti": -667574475
+      },
+      "weapon_and_armour_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "weapon_and_armour_upgraded",
+        "rtti": -1858427467
+      },
+      "week_104": {
+        "awarded": false,
+        "completed": true,
+        "id": "week_104",
+        "rtti": 1666457512
+      },
+      "week_52": {
+        "awarded": false,
+        "completed": true,
+        "id": "week_52",
+        "rtti": 1666457512
+      },
+      "welcome_home": {
+        "awarded": false,
+        "completed": true,
+        "id": "welcome_home",
+        "rtti": 186376892
+      }
+    },
+    "total_quests_finished": 21,
+    "total_recruited_stage_coach_heroes": 39,
+    "total_successful_quests_finished": 14,
+    "version": 2
+  }
+}
+{
+  "base_root": {
+    "achievements": {
+      "has_dlc_445700": {
+        "awarded": false,
+        "completed": true,
+        "id": "has_dlc_445700",
+        "rtti": -723492805
+      },
+      "plot_kill_swine_prince_1": {
+        "awarded": false,
+        "completed": true,
+        "id": "plot_kill_swine_prince_1",
+        "rtti": 196099018
+      },
+      "plot_tutorial_crypts": {
+        "awarded": false,
+        "completed": true,
+        "id": "plot_tutorial_crypts",
+        "rtti": 196099018
+      }
+    },
+    "completed_plot_quests_data": {
+      "0": {
+        "heroes": {
+          "0": {
+            "guid": 1,
+            "last_blow": false,
+            "survived": true
+          },
+          "1": {
+            "guid": 2,
+            "last_blow": false,
+            "survived": true
+          },
+          "2": {
+            "guid": 7,
+            "last_blow": false,
+            "survived": true
+          },
+          "3": {
+            "guid": 8,
+            "last_blow": false,
+            "survived": true
+          }
+        },
+        "plot_quest_id": -853023629
+      },
+      "1": {
+        "heroes": {},
+        "plot_quest_id": -853023629
+      },
+      "10": {
+        "heroes": {},
+        "plot_quest_id": -2029491964
+      },
+      "11": {
+        "heroes": {},
+        "plot_quest_id": -2029491963
+      },
+      "12": {
+        "heroes": {},
+        "plot_quest_id": -2029491962
+      },
+      "13": null,
+      "2": {
+        "heroes": {},
+        "plot_quest_id": -990732052
+      },
+      "3": {
+        "heroes": {},
+        "plot_quest_id": -2029491964
+      },
+      "4": {
+        "heroes": {},
+        "plot_quest_id": -2029491965
+      },
+      "5": {
+        "heroes": {},
+        "plot_quest_id": 1144361513
+      },
+      "6": {
+        "heroes": {},
+        "plot_quest_id": 1144361514
+      },
+      "7": {
+        "heroes": {},
+        "plot_quest_id": -853023629
+      },
+      "8": {
+        "heroes": {},
+        "plot_quest_id": -853023628
+      },
+      "9": {
+        "heroes": {},
+        "plot_quest_id": -853023627
+      }
+    },
+    "dungeon": {
+      "cove": {
+        "xp": 2
+      },
+      "crypts": {
+        "xp": 7
+      },
+      "warrens": {
+        "xp": 7
+      },
+      "weald": {
+        "xp": 12
+      }
+    },
+    "flashback_completion_counts": {},
+    "infestation": {
+      "number_of_weeks_left_in_sequence_element": 0,
+      "number_of_weeks_total_in_sequence_element": 0,
+      "rng_seed": 883147244,
+      "sequence_element_id": 0
+    },
+    "last_quest_played_id": 0,
+    "last_quest_played_successfully": false,
+    "last_quest_played_xp": 0,
+    "last_raid_quest_id": -1545023531,
+    "last_raid_success": true,
+    "last_raid_was_a_plot_quest": false,
+    "real_achievements": {
+      "abandon_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "abandon_quest",
+        "rtti": 186376892
+      },
+      "abbey_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "abbey_treatment",
+        "rtti": -1283926094
+      },
+      "abbey_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "abbey_upgraded",
+        "rtti": -1858427467
+      },
+      "all_regions": {
+        "awarded": false,
+        "completed": true,
+        "id": "all_regions",
+        "rtti": 186376892
+      },
+      "ancestors_trinkets": {
+        "awarded": false,
+        "completed": true,
+        "id": "ancestors_trinkets",
+        "rtti": 1232432132
+      },
+      "ashes_to_ashes": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "ashes_to_ashes",
+        "rtti": 1935132924
+      },
+      "beast_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 100
+          }
+        },
+        "id": "beast_100",
+        "rtti": 1935132924
+      },
+      "blacksmith_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "blacksmith_upgraded",
+        "rtti": -1858427467
+      },
+      "blinders_lifted": {
+        "awarded": false,
+        "completed": false,
+        "id": "blinders_lifted",
+        "rtti": 36236949
+      },
+      "blue_skies_ahead": {
+        "awarded": false,
+        "completed": false,
+        "id": "blue_skies_ahead",
+        "rtti": -68628877
+      },
+      "build_a_district_building": {
+        "awarded": false,
+        "completed": true,
+        "id": "build_a_district_building",
+        "rtti": -538749217
+      },
+      "build_the_red_hook": {
+        "awarded": false,
+        "completed": false,
+        "id": "build_the_red_hook",
+        "rtti": -538749217
+      },
+      "build_windmill": {
+        "awarded": false,
+        "completed": false,
+        "id": "build_windmill",
+        "rtti": -538749217
+      },
+      "burnout": {
+        "awarded": false,
+        "completed": false,
+        "id": "burnout",
+        "rtti": 2130327422
+      },
+      "caretaker_goals_complete": {
+        "awarded": false,
+        "completed": true,
+        "id": "caretaker_goals_complete",
+        "rtti": 659234388
+      },
+      "collect_the_invitation": {
+        "awarded": false,
+        "completed": false,
+        "id": "collect_the_invitation",
+        "rtti": 2100260282
+      },
+      "collect_trinket_set": {
+        "awarded": false,
+        "completed": false,
+        "id": "collect_trinket_set",
+        "rtti": 19766818
+      },
+      "cooked_to_perfection": {
+        "awarded": false,
+        "completed": false,
+        "id": "cooked_to_perfection",
+        "rtti": 251996613
+      },
+      "darkest_dungeon_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "death_to_maggot": {
+        "awarded": false,
+        "completed": false,
+        "id": "death_to_maggot",
+        "rtti": 2130327422
+      },
+      "death_to_wilbur": {
+        "awarded": false,
+        "completed": true,
+        "id": "death_to_wilbur",
+        "rtti": 2130327422
+      },
+      "deaths_door_survived_5_attacks": {
+        "awarded": false,
+        "completed": true,
+        "id": "deaths_door_survived_5_attacks",
+        "rtti": 385319812
+      },
+      "defeat_sleeper": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_sleeper",
+        "rtti": 1935132924
+      },
+      "defeat_the_brigand_vulf": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_the_brigand_vulf",
+        "rtti": 1935132924
+      },
+      "defeat_thing_from_stars": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "defeat_thing_from_stars",
+        "rtti": 1935132924
+      },
+      "dismas_and_reynauld_completed": {
+        "awarded": false,
+        "completed": false,
+        "id": "dismas_and_reynauld_completed",
+        "rtti": -1177397251
+      },
+      "dueling_duo": {
+        "awarded": false,
+        "completed": false,
+        "id": "dueling_duo",
+        "rtti": -345631331
+      },
+      "eldritch_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 71
+          }
+        },
+        "id": "eldritch_100",
+        "rtti": 1935132924
+      },
+      "entire_roster_has_curse": {
+        "awarded": false,
+        "completed": false,
+        "id": "entire_roster_has_curse",
+        "rtti": -1150347836
+      },
+      "faced_worse": {
+        "awarded": false,
+        "completed": false,
+        "id": "faced_worse",
+        "rtti": -1040457344
+      },
+      "first_boss": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_boss",
+        "rtti": 186376892
+      },
+      "first_boss_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "first_heart_attack_death": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_heart_attack_death",
+        "rtti": 2130327422
+      },
+      "first_hunger_death": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_hunger_death",
+        "rtti": 2130327422
+      },
+      "first_obstacle_death": {
+        "awarded": false,
+        "completed": false,
+        "id": "first_obstacle_death",
+        "rtti": 2130327422
+      },
+      "first_party_wipe": {
+        "boss_battle": false,
+        "rtti": 977262126
+      },
+      "first_trap_death": {
+        "awarded": false,
+        "completed": false,
+        "id": "first_trap_death",
+        "rtti": 2130327422
+      },
+      "first_victory": {
+        "awarded": false,
+        "completed": true,
+        "id": "first_victory",
+        "rtti": 186376892
+      },
+      "four_afflicted": {
+        "awarded": false,
+        "completed": true,
+        "id": "four_afflicted",
+        "rtti": 186376892
+      },
+      "four_hero_dodge_miller": {
+        "awarded": false,
+        "completed": false,
+        "id": "four_hero_dodge_miller",
+        "rtti": -221196487
+      },
+      "four_hero_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "four_hero_level_6",
+        "rtti": -1248262911
+      },
+      "game_complete": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete",
+        "rtti": 659234388
+      },
+      "game_complete_in_75_weeks": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_in_75_weeks",
+        "rtti": 659234388
+      },
+      "game_complete_ng": {
+        "awarded": false,
+        "completed": false,
+        "id": "game_complete_ng",
+        "rtti": 659234388
+      },
+      "game_complete_on_default": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_on_default",
+        "rtti": 659234388
+      },
+      "game_complete_radiant": {
+        "awarded": false,
+        "completed": true,
+        "id": "game_complete_radiant",
+        "rtti": 659234388
+      },
+      "get_crimson_curse": {
+        "awarded": false,
+        "completed": true,
+        "id": "get_crimson_curse",
+        "rtti": -1150347836
+      },
+      "get_crimson_curse_via_contagion": {
+        "awarded": false,
+        "completed": false,
+        "id": "get_crimson_curse_via_contagion",
+        "rtti": -1150347836
+      },
+      "guild_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "guild_upgraded",
+        "rtti": -1858427467
+      },
+      "hero_4_skill_upgrade": {
+        "awarded": false,
+        "completed": true,
+        "id": "hero_4_skill_upgrade",
+        "rtti": -1858427467
+      },
+      "hero_dismissed": {
+        "awarded": false,
+        "completed": true,
+        "id": "hero_dismissed",
+        "rtti": 1216605900
+      },
+      "hollow_reckoning": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "hollow_reckoning",
+        "rtti": 1935132924
+      },
+      "human_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 100
+          }
+        },
+        "id": "human_100",
+        "rtti": 1935132924
+      },
+      "kill_50": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_50",
+        "rtti": -667574475
+      },
+      "kill_all_bosses": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_all_bosses",
+        "rtti": 659234388
+      },
+      "kill_an_ally_through_curse": {
+        "awarded": false,
+        "completed": false,
+        "id": "kill_an_ally_through_curse",
+        "rtti": 2130327422
+      },
+      "kill_boss_with_four_afflicted": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_boss_with_four_afflicted",
+        "rtti": 186376892
+      },
+      "kill_boss_with_one_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "kill_boss_with_one_hero",
+        "rtti": 186376892
+      },
+      "lining_pocket": {
+        "awarded": false,
+        "completed": false,
+        "id": "lining_pocket",
+        "rtti": -978241076
+      },
+      "long_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "long_quest",
+        "rtti": 186376892
+      },
+      "lose_a_cursed_hero": {
+        "awarded": false,
+        "completed": false,
+        "id": "lose_a_cursed_hero",
+        "rtti": 2130327422
+      },
+      "lose_level_6_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "lose_level_6_hero",
+        "rtti": 2130327422
+      },
+      "lost_first_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "lost_first_hero",
+        "rtti": 2130327422
+      },
+      "lost_in_dust": {
+        "awarded": false,
+        "completed": false,
+        "id": "lost_in_dust",
+        "rtti": -1759256666
+      },
+      "medium_quest": {
+        "awarded": false,
+        "completed": true,
+        "id": "medium_quest",
+        "rtti": 186376892
+      },
+      "merciful_act": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "merciful_act",
+        "rtti": 1935132924
+      },
+      "mouth_of_madness": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "mouth_of_madness",
+        "rtti": 1935132924
+      },
+      "one_hero_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "one_hero_level_6",
+        "rtti": -1248262911
+      },
+      "one_of_each_hero": {
+        "awarded": false,
+        "completed": true,
+        "id": "one_of_each_hero",
+        "rtti": 1830069032
+      },
+      "pavlovian": {
+        "awarded": false,
+        "completed": false,
+        "id": "pavlovian",
+        "rtti": 1407869687,
+        "trinket_triggers": 0
+      },
+      "pipe_dream": {
+        "awarded": false,
+        "completed": false,
+        "id": "pipe_dream",
+        "rtti": 2130327422
+      },
+      "plowshares_to_swords": {
+        "awarded": false,
+        "completed": false,
+        "id": "plowshares_to_swords",
+        "rtti": 1482567569
+      },
+      "quest_20k_gold": {
+        "awarded": false,
+        "completed": true,
+        "id": "quest_20k_gold",
+        "rtti": -978241076
+      },
+      "quest_30_heirloom": {
+        "awarded": false,
+        "completed": true,
+        "id": "quest_30_heirloom",
+        "rtti": -978241076
+      },
+      "quirk_lock": {
+        "awarded": false,
+        "completed": true,
+        "id": "quirk_lock",
+        "rtti": -1283926094
+      },
+      "quirk_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "quirk_treatment",
+        "rtti": -1283926094
+      },
+      "rainbows_end": {
+        "awarded": false,
+        "completed": false,
+        "id": "rainbows_end",
+        "rtti": 2130327422
+      },
+      "recruit_a_flagellant": {
+        "awarded": false,
+        "completed": true,
+        "id": "recruit_a_flagellant",
+        "rtti": -1508160077
+      },
+      "rescue_a_prisoner": {
+        "awarded": false,
+        "completed": false,
+        "id": "rescue_a_prisoner",
+        "rtti": -1616639698
+      },
+      "revenant_riposte": {
+        "awarded": false,
+        "completed": false,
+        "id": "revenant_riposte",
+        "rtti": -152642956
+      },
+      "rogues_gallery": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          },
+          "2": {
+            "enemies_killed": 0
+          },
+          "3": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "rogues_gallery",
+        "rtti": 1935132924
+      },
+      "shards_well_spent": {
+        "awarded": false,
+        "completed": false,
+        "id": "shards_well_spent",
+        "rtti": -730129562
+      },
+      "single_camping_skill": {
+        "awarded": false,
+        "completed": true,
+        "id": "single_camping_skill",
+        "rtti": -1858427467
+      },
+      "single_combat_skill": {
+        "awarded": false,
+        "completed": true,
+        "id": "single_combat_skill",
+        "rtti": -1858427467
+      },
+      "slay_4_champions": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          },
+          "2": {
+            "enemies_killed": 0
+          },
+          "3": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_4_champions",
+        "rtti": 1935132924
+      },
+      "slay_a_crow": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_a_crow",
+        "rtti": 1935132924
+      },
+      "slay_a_shambler": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 1
+          }
+        },
+        "id": "slay_a_shambler",
+        "rtti": 1935132924
+      },
+      "slay_a_squiffy_with_jester": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          },
+          "1": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_a_squiffy_with_jester",
+        "rtti": 1935132924
+      },
+      "slay_the_baron": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_baron",
+        "rtti": 1935132924
+      },
+      "slay_the_countess": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_countess",
+        "rtti": 1935132924
+      },
+      "slay_the_fanatic": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_fanatic",
+        "rtti": 1935132924
+      },
+      "slay_the_viscount": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "slay_the_viscount",
+        "rtti": 1935132924
+      },
+      "start_dd_heroes_level_0": {
+        "awarded": false,
+        "completed": true,
+        "id": "start_dd_heroes_level_0",
+        "rtti": -1177397251
+      },
+      "start_quest_heroes_level_6": {
+        "awarded": false,
+        "completed": true,
+        "id": "start_quest_heroes_level_6",
+        "rtti": -1177397251
+      },
+      "taste_of_madness": {
+        "awarded": false,
+        "completed": true,
+        "id": "taste_of_madness",
+        "rtti": 186376892
+      },
+      "tavern_treatment": {
+        "awarded": false,
+        "completed": true,
+        "id": "tavern_treatment",
+        "rtti": -1283926094
+      },
+      "tavern_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "tavern_upgraded",
+        "rtti": -1858427467
+      },
+      "ten_victories": {
+        "awarded": false,
+        "completed": true,
+        "id": "ten_victories",
+        "rtti": 186376892
+      },
+      "the_perfection": {
+        "awarded": false,
+        "completed": false,
+        "id": "the_perfection",
+        "rtti": 1138779293
+      },
+      "this_is_nothing": {
+        "awarded": false,
+        "completed": false,
+        "conditions": {
+          "0": {
+            "enemies_killed": 0
+          }
+        },
+        "id": "this_is_nothing",
+        "rtti": 1935132924
+      },
+      "total_enemies": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 347
+          }
+        },
+        "id": "total_enemies",
+        "rtti": 1935132924
+      },
+      "town_fully_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "town_fully_upgraded",
+        "rtti": -1858427467
+      },
+      "twenty_five_victories": {
+        "awarded": false,
+        "completed": true,
+        "id": "twenty_five_victories",
+        "rtti": 186376892
+      },
+      "unholy_100": {
+        "awarded": false,
+        "completed": true,
+        "conditions": {
+          "0": {
+            "enemies_killed": 54
+          }
+        },
+        "id": "unholy_100",
+        "rtti": 1935132924
+      },
+      "visit_graveyard": {
+        "awarded": false,
+        "completed": true,
+        "id": "visit_graveyard",
+        "rtti": 162787250
+      },
+      "walk_500": {
+        "awarded": false,
+        "completed": true,
+        "id": "walk_500",
+        "rtti": -667574475
+      },
+      "weapon_and_armour_upgraded": {
+        "awarded": false,
+        "completed": true,
+        "id": "weapon_and_armour_upgraded",
+        "rtti": -1858427467
+      },
+      "week_104": {
+        "awarded": false,
+        "completed": true,
+        "id": "week_104",
+        "rtti": 1666457512
+      },
+      "week_52": {
+        "awarded": false,
+        "completed": true,
+        "id": "week_52",
+        "rtti": 1666457512
+      },
+      "welcome_home": {
+        "awarded": false,
+        "completed": true,
+        "id": "welcome_home",
+        "rtti": 186376892
+      }
+    },
+    "total_quests_finished": 21,
+    "total_recruited_stage_coach_heroes": 39,
+    "total_successful_quests_finished": 14,
+    "version": 2
+  }
+}

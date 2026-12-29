@@ -1,3 +1,6 @@
 [submodule "DDModGenerator/APCpp"]
 	path = DDModGenerator/APCpp
 	url = https://github.com/N00byKing/APCpp
+[submodule "SaveEditor"]
+	path = SaveEditor
+	url = https://github.com/robojumper/DarkestDungeonSaveEditor

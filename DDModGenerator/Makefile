@@ -9,9 +9,9 @@ CPPFLAGS = -DASIO_STANDALONE -DAP_NO_SCHEMA \
 LDLIBS = -lssl -lcrypto -lz -pthread
 
 TARGET = main
-SOURCES = src/main.cpp src/ModGenerator.cpp src/Client.cpp
+SOURCES = src/main.cpp src/ModGenerator.cpp src/Client.cpp src/SaveModifier.cpp
 OBJECTS = $(SOURCES:.cpp=.o)
-HEADERS = src/ModGenerator.hpp src/Client.hpp
+HEADERS = src/ModGenerator.hpp src/Client.hpp src/SaveModifier.hpp
 
 all: $(TARGET)
 
