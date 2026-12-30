@@ -231,17 +231,15 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
 }
 void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path){
     bool ancestral=items.find("Find Ancestor's Pen")!=items.end();
-    if(ancestral){
-        std::ofstream output_file(ap_quest_generations_path);
-        std::ifstream base_file("./base/quest.generation.json");
-        std::string line;
-        while(getline(base_file,line)){
-            if(line.contains("ancestral") && ancestral){line.replace(line.find("ancestral"),9,"ap_ancestral");}
-            output_file<<line<<std::endl;
-        }
-        output_file.close();
-        base_file.close();
+    std::ofstream output_file(ap_quest_generations_path);
+    std::ifstream base_file("./base/quest.generation.json");
+    std::string line;
+    while(getline(base_file,line)){
+        if(line.contains("ancestral") && ancestral){line.replace(line.find("ancestral"),9,"ap_ancestral");}
+        output_file<<line<<std::endl;
     }
+    output_file.close();
+    base_file.close();
 }
 
 void ModGenerator::APTreeSetter(std::string ap_tree_path){

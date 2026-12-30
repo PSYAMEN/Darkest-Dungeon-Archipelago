@@ -1,7 +1,7 @@
 #include "Client.hpp"
 
 
-Client::Client(std::string save_path,std::string ip,std::string,std::string slot_name,std::string passwd=""){
+Client::Client(std::string save_path,std::string ip,std::string,std::string slot_name,std::string passwd){
     modifier=SaveModifier(save_path);
     AP_Init(ip.c_str(),"Darkest Dungeon",slot_name.c_str(),passwd.c_str());
     AP_SetItemRecvCallback(RecievedItem);
@@ -36,5 +36,5 @@ void Client::ClearAll(){
 }
 
 void Client::MarkChecked(int id){
-    
+
 }
