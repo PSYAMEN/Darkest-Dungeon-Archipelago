@@ -568,6 +568,56 @@ void SaveModifier::AddMission(Mission m){
     WriteDsonFile(file,mission_path);
 }
 
+
+Entry SaveModifier::GetNewUpgrade(){
+    Entry file=GetFileContent(upgrades_path);
+    Entry& base = std::get<Entry>(file.content.at("base_root"));
+    Entry& upgrades = std::get<Entry>(base.content.at("purchases"));
+
+    Entry new_upgrades;
+    new_upgrades.valid=true;
+    for (const auto& [key, value] : upgrades.content) {
+        if (previous_upgrades.content.find(key) == previous_upgrades.content.end()) {
+            new_upgrades.content[key] = value;
+        }
+    }
+    previous_upgrades=upgrades;
+    return new_upgrades;
+}
+
+Entry SaveModifier::GetNewTrinket(){
+    Entry file=GetFileContent(trikets_path);
+    Entry& base = std::get<Entry>(file.content.at("base_root"));
+    Entry& trinkets = std::get<Entry>(base.content.at("trinkets"));
+    Entry& items = std::get<Entry>(trinkets.content.at("items"));
+
+    Entry new_trinkets;
+    new_trinkets.valid=true;
+    for (const auto& [key, value] : items.content) {
+        if (previous_trinkets.content.find(key) == previous_trinkets.content.end()) {
+            new_trinkets.content[key] = value;
+        }
+    }
+    previous_upgrades=items;
+    return new_trinkets;
+}
+
+std::vector<int32_t> SaveModifier::GetNewJournal(){
+    Entry file=GetFileContent(journal_path);
+    Entry& base = std::get<Entry>(file.content.at("base_root"));
+    std::vector<int32_t>& pages = std::get<std::vector<int32_t>>(base.content.at("read_page_indexes"));
+    
+    std::vector<int32_t> new_journal;
+    for (int value : pages) {
+        if (std::find(previous_journal.begin(), previous_journal.end(), value) == previous_journal.end()) {
+            new_journal.push_back(value);
+        }
+    }
+    previous_journal=pages;
+    return new_journal;
+}
+
+
 /*
  * Building upgrade tree IDs
  *
@@ -600,11 +650,13 @@ void SaveModifier::AddMission(Mission m){
  *
  * camping_trainer.cost               191263014
  */
-void SaveModifier::RemoveUpgrades(std::map<std::string,int> u){
 
-}
+void SaveModifier::RemoveJournal(std::vector<int32_t> j){
+    Entry file=GetFileContent(journal_path);
+    Entry& base = std::get<Entry>(file.content.at("base_root"));
+    std::vector<int>& pages = std::get<std::vector<int32_t>>(base.content.at("read_page_indexes"));
+    pages=j;
 
-void SaveModifier::RemoveJournal(std::vector<int> j){
-
+    WriteDsonFile(file,journal_path);
 }
 

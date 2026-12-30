@@ -1,0 +1,437 @@
+{
+    "trees": [
+        {
+            "id": "stage_coach.numrecruits",
+            "is_instanced": false,
+            "tags": [
+                "building",
+                "stage_coach"
+            ],
+            "requirements": [
+                {
+                    "code": "a",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 3
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 4
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_numrecruits", "requirement_code": "0"}
+                    ]
+                },
+                {
+                    "code": "b",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 8
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 10
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_numrecruits", "requirement_code": "a"}
+                    ]
+                },
+                {
+                    "code": "c",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 16
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 15
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_numrecruits","requirement_code": "b"}
+                    ]
+                },
+                {
+                    "code": "d",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 20
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 20
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_numrecruits","requirement_code": "c"}
+                    ]
+                },
+                {
+                    "code": "e",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 25
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 26
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_numrecruits","requirement_code": "d"}
+                    ]
+                }
+            ]
+        },
+      {
+         "id" : "stage_coach.ap_numrecruits",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "c",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "d",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      },
+        {
+            "id": "stage_coach.rostersize",
+            "is_instanced": false,
+            "tags": [
+                "building",
+                "stage_coach"
+            ],
+            "requirements": [
+                {
+                    "code": "a",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 3
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 4
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_rostersize","requirement_code": "0"}
+                    ]
+                },
+                {
+                    "code": "b",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 8
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 10
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_rostersize","requirement_code": "a"}
+                    ]
+                },
+                {
+                    "code": "c",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 16
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 15
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_rostersize","requirement_code": "b"}
+                    ]
+                },
+                {
+                    "code": "d",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 20
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 20
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_rostersize","requirement_code": "c"}
+                    ]
+                },
+                {
+                    "code": "e",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "deed",
+                            "amount": 25
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 26
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_rostersize","requirement_code": "d"}
+                    ]
+                }
+            ]
+        },
+      {
+         "id" : "stage_coach.ap_rostersize",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "c",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "d",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      },
+        {
+            "id": "stage_coach.upgraded_recruits",
+            "is_instanced": false,
+            "tags": [
+                "building",
+                "stage_coach"
+            ],
+            "requirements": [
+                {
+                    "code": "a",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "bust",
+                            "amount": 9
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 12
+                        }
+                    ],
+                    "prerequisite_requirements": 
+                    [
+                        {"tree_id": "stage_coach.ap_upgraded_recruits","requirement_code": "0"}
+                    ]
+                },
+                {
+                    "code": "b",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "bust",
+                            "amount": 12
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 16
+                        }
+                    ],
+                    "prerequisite_requirements":
+                    [
+                        {"tree_id": "stage_coach.ap_upgraded_recruits","requirement_code": "a"}
+                    ]
+                },
+                {
+                    "code": "c",
+                    "currency_cost": [
+                        {
+                            "type": "gold",
+                            "amount": 0
+                        },
+                        {
+                            "type": "bust",
+                            "amount": 15
+                        },
+                        {
+                            "type": "crest",
+                            "amount": 20
+                        }
+                    ],
+                    "prerequisite_requirements": [
+                        {"tree_id": "stage_coach.ap_upgraded_recruits","requirement_code": "b"}
+                    ]
+                }
+            ]
+        },
+      {
+         "id" : "stage_coach.ap_upgraded_recruits",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      }
+    ]
+}

@@ -161,12 +161,21 @@
         <entry id="trinket_rarity_ap_crow"><![CDATA[Archipelago]]></entry>
         <entry id="trinket_rarity_ap_plot_reward"><![CDATA[Archipelago]]></entry>
  
+        <entry id="str_inventory_title_trinketap_necromancer_1"><![CDATA[Icy Rock]]></entry>
+        <entry id="str_inventory_title_trinketap_necromancer_2"><![CDATA[Geo_Rock-Hive]]></entry>
+        <entry id="str_inventory_title_trinketap_necromancer_3"><![CDATA[Grub]]></entry>
+        <entry id="str_inventory_title_trinketap_prophet_1"><![CDATA[Spell Tag]]></entry>
+        <entry id="str_inventory_title_trinketap_prophet_2"><![CDATA[Full Restore]]></entry>
+        <entry id="str_inventory_title_trinketap_prophet_3"><![CDATA[Energy Root]]></entry>
         <entry id="str_inventory_title_trinketap_flesh_1"><![CDATA[Geo_Rock-Default]]></entry>
         <entry id="str_inventory_title_trinketap_flesh_2"><![CDATA[Spore_Shroom]]></entry>
         <entry id="str_inventory_title_trinketap_flesh_3"><![CDATA[Survivalist (Bonfire) - Upgrade]]></entry>
         <entry id="str_inventory_title_trinketap_swine_1"><![CDATA[Geo_Rock-Default]]></entry>
         <entry id="str_inventory_title_trinketap_swine_2"><![CDATA[TM62 Acrobatics]]></entry>
         <entry id="str_inventory_title_trinketap_swine_3"><![CDATA[Lava Cookie]]></entry>
+        <entry id="str_inventory_title_trinketap_hag_1"><![CDATA[Quick Ball]]></entry>
+        <entry id="str_inventory_title_trinketap_hag_2"><![CDATA[Geo_Rock-Deepnest]]></entry>
+        <entry id="str_inventory_title_trinketap_hag_3"><![CDATA[Talismant of the Flame]]></entry>
         <entry id="str_inventory_title_trinketap_cannon_1"><![CDATA[Metal Coat]]></entry>
         <entry id="str_inventory_title_trinketap_cannon_2"><![CDATA[Weaversong]]></entry>
         <entry id="str_inventory_title_trinketap_cannon_3"><![CDATA[Shock Drive]]></entry>

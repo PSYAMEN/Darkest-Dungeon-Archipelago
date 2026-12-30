@@ -1,7 +1,7 @@
 {
     "generation": {
         "dungeon": {
-            "generated_quests_max_threshold": 4,
+            "generated_quests_max_threshold": 6,
             "generated_dungeons": [
                 {
                     "id": "crypts",

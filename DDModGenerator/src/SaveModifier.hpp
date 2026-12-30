@@ -63,7 +63,9 @@ private:
     std::string trikets_path;
     std::string journal_path;
     std::string mission_path;
-
+    Entry previous_upgrades;
+    Entry previous_trinkets;
+    std::vector<int32_t> previous_journal;
 public:
     SaveModifier(std::string s);//path to the save folder
     //Adding stuff when recieveing checks
@@ -71,9 +73,12 @@ public:
     void AddTrinket(Trinket t);
     void AddJournal(int j);
     void AddMission(Mission m);
+    //Comparing
+    Entry GetNewUpgrade();
+    Entry GetNewTrinket();
+    std::vector<int32_t> GetNewJournal();
     //Removing stuff that need to be removed (Upgrades and Journal entries)
-    void RemoveUpgrades(std::map<std::string,int> u);//takes upgrade and its current level and removes every entre above it
-    void RemoveJournal(std::vector<int> j);//takes all obtained jounals and removes others from the list
+    void RemoveJournal(std::vector<int32_t> j);//takes all obtained jounals and removes others from the list
     //Utils
     int StringHash(const std::string& s);
     Entry GetFileContent(std::string p);

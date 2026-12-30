@@ -244,11 +244,197 @@ void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path
     }
 }
 
+void ModGenerator::APTreeSetter(std::string ap_tree_path){
+    bool abbey=items.find("Abbey (Cloister)")!=items.end();
+    bool coach=items.find("Stage Coach (Network)")!=items.end();
+    bool wagon=items.find("Nomad Wagon (Size)")!=items.end();
+    bool guild=items.find("Guild (Instructor)")!=items.end();
+    bool tavern=items.find("Tavern (Bar)")!=items.end();
+    bool sanitarium=items.find("Sanitarium (Treatment)")!=items.end();
+    bool survivalist=items.find("Survivalist (Bonfire)")!=items.end();
+    bool blacksmith=items.find("Blacksmith (Weaponsmithing)")!=items.end();
+
+    {
+        std::ofstream output_file(ap_tree_path+"abbey.upgrades.json");
+        std::ifstream base_file("./base/abbey.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+                
+            if(!abbey){
+                if(line.contains("tree_id")){line.replace(line.find(".ap_"),4,".");}
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+/*
+                        {"tree_id": "guild.skill_levels","requirement_code": "b"},
+                        {"tree_id": "blacksmith.weapon","requirement_code": "b"},
+                        {"tree_id": "blacksmith.armour","requirement_code": "b"}*/
+
+    {
+        char level='b';
+        std::ofstream output_file(ap_tree_path+"stage_coach.upgrades.json");
+        std::ifstream base_file("./base/stage_coach.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!coach){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    if(line.contains("upgraded_recruits") && line.contains("tree_id")){
+                        output_file<<line.replace(line.find('}'),1,"},")<<std::endl;
+                    }else{
+                        output_file<<line<<std::endl;
+                    }
+                }
+                if(line.contains("upgraded_recruits") && line.contains("tree_id")){
+                    output_file<<"{\"tree_id\": \"guild.skill_levels\",\"requirement_code\": \""<<level<<"\"},"<<std::endl;
+                    output_file<<"{\"tree_id\": \"blacksmith.weapon\",\"requirement_code\": \""<<level<<"\"},"<<std::endl;
+                    output_file<<"{\"tree_id\": \"blacksmith.armour\",\"requirement_code\": \""<<level<<"\"}"<<std::endl;
+                    level=level+1;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"nomad_wagon.upgrades.json");
+        std::ifstream base_file("./base/nomad_wagon.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!wagon){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"sanitarium.upgrades.json");
+        std::ifstream base_file("./base/sanitarium.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!sanitarium){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"tavern.upgrades.json");
+        std::ifstream base_file("./base/tavern.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!tavern){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"blacksmith.upgrades.json");
+        std::ifstream base_file("./base/blacksmith.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!blacksmith){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"camping_trainer.upgrades.json");
+        std::ifstream base_file("./base/camping_trainer.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!survivalist){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+
+    {
+        std::ofstream output_file(ap_tree_path+"guild.upgrades.json");
+        std::ifstream base_file("./base/guild.upgrades.json");
+        std::string line;
+        while(getline(base_file,line)){
+            if(!guild){
+                if(line.contains("tree_id")){
+                    line.replace(line.find("ap_"),3,"");
+                }
+                if(!(line.contains("requirement_code") && line.contains("0"))){
+                    output_file<<line<<std::endl;
+                }
+            }else{
+                output_file<<line<<std::endl;
+            }
+        }
+        output_file.close();
+        base_file.close();
+    }
+}
+
 void ModGenerator::Generate(std::string output_path){
     APStringsGenerate(output_path+"/localization/archipelago_items.string_table.xml");
     APLootSetter(output_path+"/loot/loot.json");
     APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
     APQuestGenerationSetter(output_path+"/campaign/quest/quest.generation.json");
+    APTreeSetter(output_path+"/upgrades/building/");
 
     fs::current_path("./localization");
     fs::path start = fs::current_path();

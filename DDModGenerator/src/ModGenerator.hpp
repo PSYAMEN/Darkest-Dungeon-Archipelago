@@ -122,5 +122,6 @@ public:
     void APLootSetter(std::string ap_loot_path);
     void APQuestSetter(std::string ap_plot_quest_path);
     void APQuestGenerationSetter(std::string ap_quest_generations_path);
+    void APTreeSetter(std::string ap_tree_path);
     void Generate(std::string output_path);
 };
