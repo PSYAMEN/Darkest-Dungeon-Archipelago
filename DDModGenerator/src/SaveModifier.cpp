@@ -598,7 +598,7 @@ Entry SaveModifier::GetNewTrinket(){
             new_trinkets.content[key] = value;
         }
     }
-    previous_upgrades=items;
+    previous_trinkets=items;
     return new_trinkets;
 }
 
