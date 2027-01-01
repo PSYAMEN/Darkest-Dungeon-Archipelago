@@ -1,8 +1,9 @@
 project.xml 237
 trinkets/ap.entries.trinkets.json 16631
 trinkets/ap.rarities.trinkets.json 834
-localization/archipelago_items.string_table.xml 10618
-localization/AP_Test_english.loc2 9899
+localization/archipelago_items.string_table.xml 11293
+localization/names.string_table.xml 207
+localization/AP_Test_english.loc2 10658
 panels/icons_equip/trinket/rarity_ap_plot_reward 41843
 panels/icons_equip/trinket/inv_trinket+ap_boss_necromancer.png 19135
 panels/icons_equip/trinket/inv_trinket+ap_flesh_2.png 19135

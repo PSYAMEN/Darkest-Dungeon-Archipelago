@@ -200,9 +200,13 @@ class DarkestWorld(World):
         for loc in self.multiworld.get_locations(self.player):
             if loc.address is None:  # skip event locations
                 continue
-            replacements.append(f"{loc.name},{loc.item.name}")
+            replacements.append(f"{loc.name},{loc.item.player}{loc.item.name}")
 
+            
+        names = [self.multiworld.get_player_name(p) for p in self.multiworld.player_ids]
         base = self.multiworld.get_out_file_name_base(self.player)
         path = os.path.join(output_directory, f"{base}.csv")
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(replacements))
+            f.write("\nPlayers,")
+            f.write(",".join(names))

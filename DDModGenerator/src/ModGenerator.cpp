@@ -17,15 +17,13 @@ Item ModGenerator::ParseLine(std::string line){
 };
 
 std::string ModGenerator::ParseKey(std::string key){
-    std::string newkey;
-    if(key.contains("A Trampled Journal") || key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates")){
+    if(key.contains("A Trampled Journal")|| key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates")){
         return "no";
     }
     if(key.contains("Upgrade")){
         std::string newkey;
         int split=key.find(" -");
-        newkey=key.substr(0,split);
-        key=newkey;
+        key=key.substr(0,split);
     }
     if(key.contains("Talismant of the Flame")){
         key=key.substr(0,27);
@@ -41,7 +39,15 @@ ModGenerator::ModGenerator(std::string replacments_path){
         temp=ParseLine(line);
         std::string key=ParseKey(temp.original);
         if (key!="no"){
-            if(items.find(key) != items.end()){
+            if(key=="Players"){
+                while (temp.replacment.find(',')!=std::string::npos){
+                    players.push_back(temp.replacment.substr(0,temp.replacment.find(',')));
+                    temp.replacment=temp.replacment.substr(temp.replacment.find(',')+1,temp.replacment.length());
+                }
+
+                players.push_back(temp.replacment.substr(0,temp.replacment.length()));
+            }
+            else if(items.find(key) != items.end()){
                 if (!items[key].contains("1-"))items[key].insert(0,"1-");
                 std::string temp_string="\n";
                 temp_string.append(1,temp.original.back());
@@ -427,12 +433,38 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
     }
 }
 
+void ModGenerator::APPlayerNameSetter(std::string ap_names_path){
+
+    std::ifstream base_file("./base/names.string_table.xml");
+    
+    std::vector<std::string> file_content;
+    std::string line;
+
+    while(getline(base_file,line)){
+        file_content.push_back(line);
+    }
+    base_file.close();
+
+    std::ofstream output_file(ap_names_path);
+
+    for(int i=0;i<3;i++){
+        output_file<<file_content[i]<<'\n';
+    }
+    for(int i=0;i<players.size();i++){
+        output_file<<"<entry id=\"hero_name_"<<i<<"\"><![CDATA["<<players[i]<<"]]></entry>\n";
+    }
+    for(int i=3;i<file_content.size();i++){
+        output_file<<file_content[i]<<"\n";
+    }
+}
+
 void ModGenerator::Generate(std::string output_path){
     APStringsGenerate(output_path+"/localization/archipelago_items.string_table.xml");
     APLootSetter(output_path+"/loot/loot.json");
     APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
     APQuestGenerationSetter(output_path+"/campaign/quest/quest.generation.json");
     APTreeSetter(output_path+"/upgrades/building/");
+    APPlayerNameSetter(output_path+"localization/names.string_table.xml");
 
     fs::current_path("./localization");
     fs::path start = fs::current_path();

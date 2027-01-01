@@ -11,7 +11,7 @@ class ModGenerator
 {
 private:
     std::map<std::string,std::string> items;
- 
+    std::vector<std::string> players;
     const std::map<std::string,int> APStrings={
         {"Find Necromancer's Collar",4},
         {"Find Prophet's Eye",5},
@@ -123,5 +123,6 @@ public:
     void APQuestSetter(std::string ap_plot_quest_path);
     void APQuestGenerationSetter(std::string ap_quest_generations_path);
     void APTreeSetter(std::string ap_tree_path);
+    void APPlayerNameSetter(std::string ap_names_path);
     void Generate(std::string output_path);
 };
