@@ -32,11 +32,7 @@ static std::string ExpandHome(std::string path) {
  
 int main() {
     try {
-        std::string savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
-        while(!std::filesystem::is_directory(savePath)) {
-            std::cerr << "That folder does not exist.\n";
-            savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
-        }
+
  
         // the second argument your old main passed to Generate()
         std::string generateArg = ExpandHome(Ask("Mod foler Path (empty if already generated)"));
@@ -52,6 +48,11 @@ int main() {
         if(replacments!="" && generateArg!=""){
             ModGenerator generator(replacments);
             generator.Generate(generateArg);
+        }
+        std::string savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
+        while(!std::filesystem::is_directory(savePath)) {
+            std::cerr << "That folder does not exist.\n";
+            savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
         }
         std::string server = Ask("Server", "localhost:38281");
         std::string slot = Ask("Slot name");
