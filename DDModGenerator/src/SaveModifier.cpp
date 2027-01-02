@@ -571,34 +571,53 @@ void SaveModifier::AddMission(Mission m){
 
 Entry SaveModifier::GetNewUpgrade(){
     Entry file=GetFileContent(upgrades_path);
-    Entry& base = std::get<Entry>(file.content.at("base_root"));
-    Entry& upgrades = std::get<Entry>(base.content.at("purchases"));
 
     Entry new_upgrades;
     new_upgrades.valid=true;
-    for (const auto& [key, value] : upgrades.content) {
-        if (previous_upgrades.content.find(key) == previous_upgrades.content.end()) {
-            new_upgrades.content[key] = value;
+
+    Entry* node=&file;
+    for(const char* name : {"base_root","purchases"}){
+        auto it=node->content.find(name);
+        Entry* next = it==node->content.end() ? nullptr : std::get_if<Entry>(&it->second);
+        if(!next){
+            std::cerr<<"No '"<<name<<"' in "<<upgrades_path<<'\n';
+            return new_upgrades;
+        }
+        node=next;
+    }
+
+    for(const auto& [key,value] : node->content){
+        if(previous_upgrades.content.find(key)==previous_upgrades.content.end()){
+            new_upgrades.content[key]=value;
         }
     }
-    previous_upgrades=upgrades;
+    previous_upgrades=*node;
     return new_upgrades;
 }
 
 Entry SaveModifier::GetNewTrinket(){
     Entry file=GetFileContent(trikets_path);
-    Entry& base = std::get<Entry>(file.content.at("base_root"));
-    Entry& trinkets = std::get<Entry>(base.content.at("trinkets"));
-    Entry& items = std::get<Entry>(trinkets.content.at("items"));
 
     Entry new_trinkets;
     new_trinkets.valid=true;
-    for (const auto& [key, value] : items.content) {
-        if (previous_trinkets.content.find(key) == previous_trinkets.content.end()) {
-            new_trinkets.content[key] = value;
+
+    Entry* node=&file;
+    for(const char* name : {"base_root","trinkets","items"}){
+        auto it=node->content.find(name);
+        Entry* next = it==node->content.end() ? nullptr : std::get_if<Entry>(&it->second);
+        if(!next){
+            std::cerr<<"No '"<<name<<"' in "<<trikets_path<<'\n';
+            return new_trinkets;    // nothing to send
+        }
+        node=next;
+    }
+
+    for(const auto& [key,value] : node->content){
+        if(previous_trinkets.content.find(key)==previous_trinkets.content.end()){
+            new_trinkets.content[key]=value;
         }
     }
-    previous_trinkets=items;
+    previous_trinkets=*node;
     return new_trinkets;
 }
 

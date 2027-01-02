@@ -35,7 +35,7 @@ class DarkestWorld(World):
     options_dataclass = DarkestOptions
     options: DarkestOptions
 
-    required_client_version = (0, 6, 7)
+    required_client_version = (0,5,1)
 
     dd_can_gen_without_yaml = False
 

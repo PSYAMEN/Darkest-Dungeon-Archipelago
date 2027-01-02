@@ -59,9 +59,6 @@ ModGenerator::ModGenerator(std::string replacments_path){
             }
         }
     }
-    for (auto i : items){
-        std::cout<<i.first<<std::endl;
-    }
     content.close();
 }
 
@@ -471,7 +468,7 @@ void ModGenerator::Generate(std::string output_path){
     
     fs::current_path(fs::path(output_path) / "localization");
     std::string compile="wine ";
-    compile.append(start / "localization.exe -prefix AP_Test");
+    compile.append(start / "localization.exe -prefix AP_Test > /dev/null 2>&1");
     std::system(compile.c_str());
 
     fs::current_path("..");

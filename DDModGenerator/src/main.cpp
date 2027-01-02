@@ -1,25 +1,66 @@
+#include <cstdlib>
+#include <exception>
+#include <filesystem>
+#include <iostream>
+#include <string>
+
+#include "Client.hpp"
 #include "ModGenerator.hpp"
-#include "SaveModifier.hpp"
 
-int main(int argc, char *argv[]){
-    ModGenerator mod_generator(argv[1]);
-    mod_generator.Generate(argv[2]);
-    SaveModifier test= SaveModifier(argv[1]);
-    Upgrade u;
-    u.instance_number = 0;
-    u.tree_id = "ap_sanitarium.cost";
-    u.requirement_code = 'a';
-    u.is_purchased = true;
-    //test.AddUpgrade(u);
+static std::string Ask(const std::string& question, const std::string& fallback = "") {
+    std::cout << question;
+    if (!fallback.empty()) std::cout << " [" << fallback << "]";
+    std::cout << ": " << std::flush;
 
-    Trinket t;
-    t.id="move_stone";
-    //test.AddTrinket(t);
+    std::string answer;
+    std::getline(std::cin, answer);
+    return answer.empty() ? fallback : answer;
+}
 
-    //test.AddJournal(18);
+// C++ does not expand "~" by itself
+static std::string ExpandHome(std::string path) {
+    const char* home = std::getenv("HOME");
+    if (home && !path.empty() && path[0] == '~') path.replace(0, 1, home);
+    return path;
+}
 
-    Mission m;
-    m.plot_quest_id="plot_tutorial_crypts";
-    //test.AddMission(m);
+int main() {
+    try {
+        std::string savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
+        while(!std::filesystem::is_directory(savePath)) {
+            std::cerr << "That folder does not exist.\n";
+            savePath = ExpandHome(Ask("Save folder (.../262060/remote/profile_N)"));
+        }
+
+        // the second argument your old main passed to Generate()
+        std::string generateArg = ExpandHome(Ask("Mod foler Path (empty if already generated)"));
+        while(!std::filesystem::is_directory(generateArg) && generateArg!="") {
+            std::cerr << "That folder does not exist.\n";
+            generateArg = ExpandHome(Ask("Mod foler Path (empty if already generated)"));
+        }
+        std::string replacments = ExpandHome(Ask("Replacement file (AP_*_P*_PlayerName.csv)"));
+        while (!std::filesystem::is_regular_file(replacments) && replacments!="") {
+            std::cerr << "That file does not exist.\n";
+            replacments = ExpandHome(Ask("Replacement file (AP_*_P*_PlayerName.csv)"));
+        }
+        if(replacments!="" && generateArg!=""){
+            ModGenerator generator(replacments);
+            generator.Generate(generateArg);
+        }
+        std::string server = Ask("Server", "localhost:38281");
+        std::string slot = Ask("Slot name");
+        if (slot.empty()) {
+            std::cerr << "A slot name is required.\n";
+            return 1;
+        }
+        std::string password = Ask("Password (empty if none)");
+
+        Client client(savePath, server, slot, password);
+        std::cout << "Client started, press Ctrl+C to quit.\n";
+        Client::Exec();     // blocks
+    } catch (const std::exception& e) {
+        std::cerr << "Error: " << e.what() << '\n';
+        return 1;
+    }
     return 0;
 }

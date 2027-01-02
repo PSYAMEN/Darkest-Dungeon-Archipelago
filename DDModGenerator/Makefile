@@ -1,28 +1,26 @@
 CXX = g++
 CXXFLAGS = -Wall -Wextra -std=c++23
-CPPFLAGS = -DASIO_STANDALONE -DAP_NO_SCHEMA \
-	-isystem third_party/apclientpp \
-	-isystem third_party/wswrap/include \
-	-isystem third_party/json/include \
-	-isystem third_party/websocketpp \
-	-isystem third_party/asio/asio/include
-LDLIBS = -lssl -lcrypto -lz -pthread
+LDFLAGS = -LAPCpp/build -Wl,-rpath,'$$ORIGIN/APCpp/build'
+LDLIBS = -lAPCpp -lssl -lcrypto -lz -pthread
 
 TARGET = main
-SOURCES = src/main.cpp src/ModGenerator.cpp src/SaveModifier.cpp
+APLIB = APCpp/build/libAPCpp.so
+SOURCES = src/main.cpp src/ModGenerator.cpp src/SaveModifier.cpp src/Client.cpp
 OBJECTS = $(SOURCES:.cpp=.o)
-HEADERS = src/ModGenerator.hpp src/SaveModifier.hpp
+HEADERS = src/ModGenerator.hpp src/SaveModifier.hpp src/Client.hpp APCpp/Archipelago.h
 
 all: $(TARGET)
 
-# websocketpp 0.8.2 does not build as C++23
-src/Client.o: CXXFLAGS = -Wall -Wextra -std=c++17
+$(TARGET): $(OBJECTS) $(APLIB)
+	$(CXX) $(CXXFLAGS) -o $@ $(OBJECTS) $(LDFLAGS) $(LDLIBS)
 
-$(TARGET): $(OBJECTS)
-	$(CXX) $(CXXFLAGS) -o $(TARGET) $(OBJECTS) $(LDLIBS)
+# builds APCpp only when the library is missing
+$(APLIB):
+	cmake -S APCpp -B APCpp/build
+	cmake --build APCpp/build
 
 %.o: %.cpp $(HEADERS)
-	$(CXX) $(CXXFLAGS) $(CPPFLAGS) -c $< -o $@
+	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJECTS) $(TARGET)

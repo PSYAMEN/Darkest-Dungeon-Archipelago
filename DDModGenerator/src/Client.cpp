@@ -44,7 +44,7 @@ std::vector<std::string> Client::GetNewTrinkets(){
     for(auto& t:new_trinkets.content){
         Entry trinket=std::get<Entry>(t.second);
         std::string id=std::get<std::string>(trinket.content.at("id"));
-        if(TrinketMap.location_to_id.count(id)) parsed.push_back(id);
+        if(TrinketMap.location_to_id.count (id)) parsed.push_back(id);
     }
     return parsed;
 }
@@ -56,7 +56,7 @@ std::vector<std::string> Client::GetNewUpgrades(){
     for(auto& full:new_upgrades.content){
         Entry upgrade=std::get<Entry>(full.second);
         for(const auto& [id,tree]:UpgradeMap.id_to_location){
-            if(std::get<int>(upgrade.content.at("tree"))==modifier.StringHash(tree)){
+            if(std::get<int>(upgrade.content.at("tree_id"))==modifier.StringHash(tree)){
                 parsed.push_back(tree);
             }
         }
