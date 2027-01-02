@@ -57,7 +57,9 @@ std::vector<std::string> Client::GetNewTrinkets(){
 
     for(auto t:new_trinkets.content){
         Entry trinket=std::get<Entry>(t.second);
-        new_trinkets_parsed.push_back(std::get<std::string>(trinket.content.at("id")));
+        if(TrinketMap.location_to_id.find(std::get<std::string>(trinket.content.at("id")))!=TrinketMap.location_to_id.end()){
+            new_trinkets_parsed.push_back(std::get<std::string>(trinket.content.at("id")));
+        }
     }
 
     return new_trinkets_parsed;
@@ -73,9 +75,9 @@ std::vector<std::string> Client::GetNewUpgrades(){
     std::vector<std::string> new_trinkets_parsed;
     for(auto upgrade_full:new_upgrades.content){
         Entry upgrade=std::get<Entry>(upgrade_full.second);
-        for(auto trinket_id:TrinketMap.id_to_location){
-            if(std::get<int>(upgrade.content.at("tree"))==modifier.StringHash(trinket_id.second)){
-                new_trinkets_parsed.push_back(trinket_id.second);
+        for(auto upgrade_id:UpgradeMap.id_to_location){
+            if(std::get<int>(upgrade.content.at("tree"))==modifier.StringHash(upgrade_id.second)){
+                new_trinkets_parsed.push_back(upgrade_id.second);
             }
         }
     }
