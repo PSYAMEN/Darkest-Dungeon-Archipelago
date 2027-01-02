@@ -359,7 +359,7 @@ Entry SaveModifier::GetFileContent(std::string p){
             size_t alignedPos = (nextOff - pos == 1) ? pos : ((pos + 3u) & ~size_t(3u));
             const uint8_t* payload = dataBase + (alignedPos <= nextOff ? alignedPos : pos);
             size_t payloadSize = (alignedPos <= nextOff) ? (nextOff - alignedPos) : (nextOff - pos);
-            currentObj->content[name] = DecodePayload(name, payload, payloadSize, { { "upgrades", FieldHint::Char } });
+            currentObj->content[name] = DecodePayload(name, payload, payloadSize, { { "upgrades", FieldHint::Char }, { "read_page_indexes", FieldHint::IntVector } });
             if (--stack.back().remainingChildren <= 0 && stack.size() > 1) {
                 stack.pop_back();
             }

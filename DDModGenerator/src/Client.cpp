@@ -10,6 +10,16 @@
 #include <variant>
 
 
+// journal page number -> location id (0 if unknown)
+static int64_t JournalLocation(int page){
+    constexpr int64_t base=2006000;
+    if(page>=1  && page<=6)  return base+171+(page-1);     // Journal of Darius
+    if(page>=7  && page<=11) return base+177+(page-7);     // The Blackest of Fates
+    if(page>=12 && page<=15) return base+161+(page-12);    // A Trampled Journal
+    if(page>=16 && page<=21) return base+165+(page-16);    // Blood Soaked Pages
+    return 0;
+}
+
 Client::Client(std::string save_path,std::string ip,std::string slot_name,std::string passwd){
     FillMaps();
     modifier=SaveModifier(save_path);
@@ -90,6 +100,21 @@ void Client::GetNewItems(){
             AP_SendItem(id);
         }
     }
+    // last, so a journal problem can't block the other checks
+    for(int page:modifier.GetNewJournal()){
+        int64_t id=JournalLocation(page);
+        if(id==0) continue;
+
+        bool received=false;        // pages we added ourselves are not checks
+        for(const auto& [itemId,item]:Items()){
+            if(item.kind==ItemKind::Journal && item.journal==page && AllItems.count(itemId)) received=true;
+        }
+        if(!received && checked.insert(id).second){
+            std::cout<<"Sending journal page "<<page<<std::endl;
+            AP_SendItem(id);
+        }
+    }
+
 }
 
 void Client::RecievedItem(int64_t id,bool notif){
