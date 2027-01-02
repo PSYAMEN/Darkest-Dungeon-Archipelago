@@ -43,10 +43,10 @@ struct Mission{
 };
 
 struct Upgrade{
-    Content instance_number;
+    Content instance_number=0;
     std::string tree_id; //This will be hashed when saved
     char requirement_code;
-    Content is_purchased;
+    Content is_purchased=true;
 };
 
 /*
