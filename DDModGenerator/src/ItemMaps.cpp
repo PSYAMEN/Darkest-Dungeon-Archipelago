@@ -23,7 +23,7 @@ const std::map<int64_t,ItemInfo>& Client::Items(){
         {base+16, {ItemKind::Upgrade, "sanitarium.ap_slots", 0}},   // Sanitarium (Cells)
         {base+17, {ItemKind::Upgrade, "abbey.ap_meditation", 0}},   // Abbey (Cloister)
         {base+18, {ItemKind::Upgrade, "abbey.ap_prayer", 0}},   // Abbey (Transept)
-        {base+19, {ItemKind::Upgrade, "abbey.ap_flagelation", 0}},   // Abbey (Penance)
+        {base+19, {ItemKind::Upgrade, "abbey.ap_flagellation", 0}},   // Abbey (Penance)
         {base+20, {ItemKind::Mission, "ap_plot_kill_necromancer_1", 0}},   // Necromancer Unlock - 1
         {base+21, {ItemKind::Mission, "ap_plot_kill_necromancer_2", 0}},   // Necromancer Unlock - 2
         {base+22, {ItemKind::Mission, "ap_plot_kill_necromancer_3", 0}},   // Necromancer Unlock - 3

@@ -98,12 +98,12 @@ void Client::FillMaps(){
     UpgradeMap.add(base+90,"abbey.prayer:d");   // Abbey (Transept) - Upgrade 4
     UpgradeMap.add(base+91,"abbey.prayer:e");   // Abbey (Transept) - Upgrade 5
     UpgradeMap.add(base+92,"abbey.prayer:f");   // Abbey (Transept) - Upgrade 6
-    UpgradeMap.add(base+93,"abbey.flagelation:a");   // Abbey (Penance) - Upgrade 1
-    UpgradeMap.add(base+94,"abbey.flagelation:b");   // Abbey (Penance) - Upgrade 2
-    UpgradeMap.add(base+95,"abbey.flagelation:c");   // Abbey (Penance) - Upgrade 3
-    UpgradeMap.add(base+96,"abbey.flagelation:d");   // Abbey (Penance) - Upgrade 4
-    UpgradeMap.add(base+97,"abbey.flagelation:e");   // Abbey (Penance) - Upgrade 5
-    UpgradeMap.add(base+98,"abbey.flagelation:f");   // Abbey (Penance) - Upgrade 6
+    UpgradeMap.add(base+93,"abbey.flagellation:a");   // Abbey (Penance) - Upgrade 1
+    UpgradeMap.add(base+94,"abbey.flagellation:b");   // Abbey (Penance) - Upgrade 2
+    UpgradeMap.add(base+95,"abbey.flagellation:c");   // Abbey (Penance) - Upgrade 3
+    UpgradeMap.add(base+96,"abbey.flagellation:d");   // Abbey (Penance) - Upgrade 4
+    UpgradeMap.add(base+97,"abbey.flagellation:e");   // Abbey (Penance) - Upgrade 5
+    UpgradeMap.add(base+98,"abbey.flagellation:f");   // Abbey (Penance) - Upgrade 6
 
     // key is the trinket id
     TrinketMap.add(base+99,"ap_necromancer_1");   // Defeat Necromancer - 1

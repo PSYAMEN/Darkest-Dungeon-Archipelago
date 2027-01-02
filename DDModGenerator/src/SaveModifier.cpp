@@ -365,7 +365,9 @@ Entry SaveModifier::GetFileContent(std::string p){
             }
         }
     }
-    return *rootPtr;
+    Entry result=std::move(*rootPtr);
+    delete rootPtr;
+    return result;
 
 }
 
@@ -514,7 +516,6 @@ void SaveModifier::AddUpgrade(Upgrade u){
     new_upgrade.content["is_purchased"]=u.is_purchased;
     std::get<Entry>(base.content.at("purchases")).content[std::to_string(new_highest)]=new_upgrade;
 
-    PrintDsonAsJson(file);
     WriteDsonFile(file,upgrades_path);
 }
 
@@ -615,7 +616,7 @@ Entry SaveModifier::GetNewUpgrade(){
             new_upgrades.content[key]=value;
         }
     }
-    previous_upgrades=*node;
+    new_upgrades.content=node->content;   // every purchase, every time
     return new_upgrades;
 }
 
