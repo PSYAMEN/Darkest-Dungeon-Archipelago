@@ -1,0 +1,356 @@
+{
+   "trees":
+   [
+    {
+        "id": "sanitarium.cost",
+        "is_instanced": false,
+        "tags": [ "building", "sanitarium" ],
+        "requirements": [
+            {
+                "code": "a",
+                "currency_cost": [
+                    { "type": "gold", "amount": 0 },
+                    { "type": "bust", "amount": 3 },
+                    { "type": "crest", "amount": 3 }
+                ],
+                "prerequisite_requirements": [
+                    { "tree_id": "sanitarium.ap_cost", "requirement_code": "0" }
+                ]
+            },
+            {
+                "code": "b",
+                "currency_cost": [
+                    { "type": "gold", "amount": 0 },
+                    { "type": "bust", "amount": 8 },
+                    { "type": "crest", "amount": 5 }
+                ],
+                "prerequisite_requirements": [
+                    { "tree_id": "sanitarium.ap_cost", "requirement_code": "a" }
+                ]
+            },
+            {
+                "code": "c",
+                "currency_cost": [
+                    { "type": "gold", "amount": 0 },
+                    { "type": "bust", "amount": 12 },
+                    { "type": "crest", "amount": 8 }
+                ],
+                "prerequisite_requirements": [
+                    { "tree_id": "sanitarium.ap_cost", "requirement_code": "b" }
+                ]
+            },
+            {
+                "code": "d",
+                "currency_cost": [
+                    { "type": "gold", "amount": 0 },
+                    { "type": "bust", "amount": 16 },
+                    { "type": "crest", "amount": 10 }
+                ],
+                "prerequisite_requirements": [
+                    { "tree_id": "sanitarium.ap_cost", "requirement_code": "c" }
+                ]
+            },
+            {
+                "code": "e",
+                "currency_cost": [
+                    { "type": "gold", "amount": 0 },
+                    { "type": "bust", "amount": 21 },
+                    { "type": "crest", "amount": 13 }
+                ],
+                "prerequisite_requirements": [
+                    { "tree_id": "sanitarium.ap_cost", "requirement_code": "d" }
+                ]
+            }
+        ]
+    },
+      {
+         "id" : "sanitarium.ap_cost",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "c",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "d",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      },
+
+    {
+         "id" : "sanitarium.disease_quirk_cost",
+         "is_instanced" : false,
+         "tags" : ["building","sanitarium"],
+         "requirements" : 
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+                  { "type" : "gold", "amount" : 0},
+                  { "type" : "bust", "amount" : 3},
+                  { "type" : "crest", "amount" : 3}
+               ],
+               "prerequisite_requirements" :
+               [
+               { "tree_id" : "sanitarium.ap_disease_quirk_cost", "requirement_code" : "0" }
+            ]
+         },
+         {
+            "code" : "b",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 8},
+               { "type" : "crest", "amount" : 5}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_disease_quirk_cost", "requirement_code" : "a" }
+            ]
+         },
+         {
+            "code" : "c",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 12},
+               { "type" : "crest", "amount" : 8}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_disease_quirk_cost", "requirement_code" : "b" }
+            ]
+         },
+         {
+            "code" : "d",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 16},
+               { "type" : "crest", "amount" : 10}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_disease_quirk_cost", "requirement_code" : "c" }
+            ]
+         },
+         {
+            "code" : "e",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 21},
+               { "type" : "crest", "amount" : 13}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_disease_quirk_cost", "requirement_code" : "d" }
+            ]
+         }
+      ]
+   },
+      {
+         "id" : "sanitarium.ap_disease_quirk_cost",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "c",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "d",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      },
+
+
+      {
+         "id" : "sanitarium.slots",
+         "is_instanced" : false,
+         "tags" : ["building","sanitarium"],
+         "requirements" : 
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+                  { "type" : "gold", "amount" : 0},
+                  { "type" : "bust", "amount" : 10},
+                  { "type" : "crest", "amount" : 6}
+               ],
+               "prerequisite_requirements" :
+               [
+                  { "tree_id" : "sanitarium.ap_slots", "requirement_code" : "0" }  
+
+            ]
+         },
+         {
+               "code" : "b",
+               "currency_cost" :
+               [
+                  { "type" : "gold", "amount" : 0},
+                  { "type" : "bust", "amount" : 20},
+                  { "type" : "crest", "amount" : 13}
+               ],
+               "prerequisite_requirements" :
+               [
+                  { "tree_id" : "sanitarium.ap_slots", "requirement_code" : "a" }               
+            ]
+         },
+
+         {
+            "code" : "c",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 30},
+               { "type" : "crest", "amount" : 19}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_slots", "requirement_code" : "b" }
+            ]
+         },
+
+         {
+            "code" : "d",
+            "currency_cost" :
+            [
+               { "type" : "gold", "amount" : 0},
+               { "type" : "bust", "amount" : 60},
+               { "type" : "crest", "amount" : 38}
+            ],
+            "prerequisite_requirements" :
+            [
+               { "tree_id" : "sanitarium.ap_slots", "requirement_code" : "c" }
+            ]
+         }
+      ]
+   },
+      {
+         "id" : "sanitarium.ap_slots",
+         "is_instanced" : false,
+         "tags" : [],
+         "requirements" :
+         [
+            {
+               "code" : "a",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "b",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "c",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            },
+            {
+               "code" : "0",
+               "currency_cost" :
+               [
+               ],
+               "prerequisite_requirements" :
+               [
+               ]
+            }
+         ]
+      }
+]
+}

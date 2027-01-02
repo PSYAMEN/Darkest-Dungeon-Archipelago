@@ -134,7 +134,7 @@ void PrintJsonEscaped(const std::string& s) {
 
 
 
-constexpr u_int8_t kMagic[4] = { 0x01, 0xB1, 0x00, 0x00 };
+constexpr uint8_t kMagic[4] = { 0x01, 0xB1, 0x00, 0x00 };
 constexpr int32_t kHeaderSize = 64;
 
 struct Meta1Entry {
@@ -176,14 +176,14 @@ SaveModifier::SaveModifier(std::string s){
 
 
 
-u_int16_t ReadU16LE(const u_int8_t* p) {
-    return static_cast<u_int16_t>(p[0]) | (static_cast<u_int16_t>(p[1]) << 8);
+uint16_t ReadU16LE(const uint8_t* p) {
+    return static_cast<uint16_t>(p[0]) | (static_cast<uint16_t>(p[1]) << 8);
 }
-int32_t ReadI32LE(const u_int8_t* p) {
-    u_int32_t u = static_cast<u_int32_t>(p[0])
-        | (static_cast<u_int32_t>(p[1]) << 8)
-        | (static_cast<u_int32_t>(p[2]) << 16)
-        | (static_cast<u_int32_t>(p[3]) << 24);
+int32_t ReadI32LE(const uint8_t* p) {
+    uint32_t u = static_cast<uint32_t>(p[0])
+        | (static_cast<uint32_t>(p[1]) << 8)
+        | (static_cast<uint32_t>(p[2]) << 16)
+        | (static_cast<uint32_t>(p[3]) << 24);
     return static_cast<int32_t>(u);
 }
 float ReadFloatLE(const uint8_t* p) {
@@ -285,7 +285,7 @@ Entry SaveModifier::GetFileContent(std::string p){
     std::streamsize size=file.tellg();
     if(size<=0)return Entry();
 
-    std::vector<u_int8_t> buf(static_cast<size_t>(size));
+    std::vector<uint8_t> buf(static_cast<size_t>(size));
     file.seekg(0, std::ios::beg);
     if (!file.read(reinterpret_cast<char*>(buf.data()), size)) return Entry();
 
@@ -305,14 +305,14 @@ Entry SaveModifier::GetFileContent(std::string p){
     }
     std::vector<Meta1Entry> meta1(static_cast<size_t>(numMeta1));
     for (int i = 0; i < numMeta1; ++i) {
-        const u_int8_t* p = buf.data() + meta1Offset + i * 16;
+        const uint8_t* p = buf.data() + meta1Offset + i * 16;
         meta1[i] = Meta1Entry{
             ReadI32LE(p), ReadI32LE(p + 4), ReadI32LE(p + 8), ReadI32LE(p + 12)
         };
     }
     std::vector<Meta2Entry> meta2(static_cast<size_t>(numMeta2));
     for (int i = 0; i < numMeta2; ++i) {
-        const u_int8_t* p = buf.data() + meta2Offset + i * 12;
+        const uint8_t* p = buf.data() + meta2Offset + i * 12;
         meta2[i] = Meta2Entry{ ReadI32LE(p), ReadI32LE(p + 4), ReadI32LE(p + 8) };
     }
     // Build sorted unique offsets for field-size heuristic

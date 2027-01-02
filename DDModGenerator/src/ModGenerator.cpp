@@ -1,12 +1,12 @@
 #include "ModGenerator.hpp"
-
+ 
 #include <fstream>
 #include <cstdlib>
 #include <filesystem>
 #include <set>
-
+ 
 namespace fs = std::filesystem;
-
+ 
 Item ModGenerator::ParseLine(std::string line){
     std::string original;
     std::string replacment;
@@ -15,7 +15,7 @@ Item ModGenerator::ParseLine(std::string line){
     replacment=line.substr(split+1,line.length());
     return Item({original,replacment,false});
 };
-
+ 
 std::string ModGenerator::ParseKey(std::string key){
     if(key.contains("A Trampled Journal")|| key.contains("Blood Soaked Pages") || key.contains("Journal of Darius") || key.contains("The Blackest of Fates")){
         return "no";
@@ -30,7 +30,7 @@ std::string ModGenerator::ParseKey(std::string key){
     }
     return key;
 }
-
+ 
 ModGenerator::ModGenerator(std::string replacments_path){
     std::ifstream content(replacments_path);
     std::string line;
@@ -44,7 +44,7 @@ ModGenerator::ModGenerator(std::string replacments_path){
                     players.push_back(temp.replacment.substr(0,temp.replacment.find(',')));
                     temp.replacment=temp.replacment.substr(temp.replacment.find(',')+1,temp.replacment.length());
                 }
-
+ 
                 players.push_back(temp.replacment.substr(0,temp.replacment.length()));
             }
             else if(items.find(key) != items.end()){
@@ -61,16 +61,16 @@ ModGenerator::ModGenerator(std::string replacments_path){
     }
     content.close();
 }
-
+ 
 ModGenerator::~ModGenerator(){
 }
-
+ 
 void ModGenerator::APStringsGenerate(std::string ap_strings_path){
     std::ifstream base_file("./base/archipelago_items_base.string_table.xml");
     
     std::vector<std::string> file_content;
     std::string line;
-
+ 
     while(getline(base_file,line)){
         file_content.push_back(line);
     }
@@ -86,16 +86,16 @@ void ModGenerator::APStringsGenerate(std::string ap_strings_path){
     }
     output_file.close();
 }
-
-
-
+ 
+ 
+ 
 void ModGenerator::APLootSetter(std::string ap_loot_path){
     bool ancestral=items.find("Find Ancestor's Pen")!=items.end();
     bool ancestral_shuffler=items.find("Find Ancestor's Bottle")!=items.end();
     bool madman=items.find("Find Aria Box")!=items.end();
     bool collector=items.find("Find Dismas's Head")!=items.end();
     bool courtier=items.find("Find Tempting Goblet")!=items.end();
-
+ 
     if(ancestral || ancestral_shuffler || madman || collector || courtier){
         std::ofstream output_file(ap_loot_path);
         std::ifstream base_file("./base/loot.json");
@@ -112,7 +112,7 @@ void ModGenerator::APLootSetter(std::string ap_loot_path){
         base_file.close();
     }
 }
-
+ 
 void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool boss_crew=items.find("Find Crew's Bell")!=items.end();
     bool boss_siren=items.find("Find Siren's Conch")!=items.end();
@@ -126,7 +126,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     bool dd_trinket=items.find("Find Talismant of the Flame")!=items.end();
     bool crow=items.find("Find Distended Crowseye")!=items.end();
     bool vvulf=items.find("Defeat Vvulf")!=items.end();
-
+ 
     // open = no gate: nothing to unlock, or its location is not in items
     std::set<std::string> open;
     if(items.find("Defeat Necromancer - 1")==items.end()){open.insert("plot_kill_necromancer_1");}
@@ -158,7 +158,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     if(items.find("Complete Darkest Dungeon Assault 3")==items.end()){open.insert("plot_darkest_dungeon_3");}
     if(items.find("Complete Darkest Dungeon Assault 4")==items.end()){open.insert("plot_darkest_dungeon_4");}
     if(!vvulf){open.insert("plot_town_invasion_0");}
-
+ 
     // quest -> reward trinket, only when its location is in items
     std::map<std::string,std::string> rewards;
     struct Reward{std::string quest,location,trinket;};
@@ -184,7 +184,7 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
     if(vvulf){rewards["plot_town_invasion_0"]="ap_plot_town_invasion_0";}
     bool in_reward=false;
     int depth=0,count=0;
-
+ 
     std::ofstream output_file(ap_plot_quest_path);
     std::ifstream base_file("./base/quest.plot_quests.json");
     std::string line,id;
@@ -203,10 +203,10 @@ void ModGenerator::APQuestSetter(std::string ap_plot_quest_path){
         if(id.starts_with("plot_darkest_dungeon_") && !open.contains(id) && line.contains("\"is_progression\": true")){
             line.replace(line.find("true"),4,"false");
         }
-
+ 
         // gated bosses: only the credit should lock them, not the region level (ap_ gates stay at 8)
         if(id.starts_with("plot_kill_") && !open.contains(id) && line.contains("\"dungeon_level\"")){line.replace(line.find(':'),std::string::npos,": 0,");}
-
+ 
         if(line.contains("\"rarity\": \"crow\"") && crow){line.replace(line.find("\"crow\""),6,"\"ap_crow\"");}
         if(line.contains("boss_crew") && boss_crew){line.replace(line.find("boss_crew"),9,"ap_boss_crew");}
         if(line.contains("boss_siren") && boss_siren){line.replace(line.find("boss_siren"),10,"ap_boss_siren");}
@@ -244,7 +244,7 @@ void ModGenerator::APQuestGenerationSetter(std::string ap_quest_generations_path
     output_file.close();
     base_file.close();
 }
-
+ 
 void ModGenerator::APTreeSetter(std::string ap_tree_path){
     bool abbey=items.find("Abbey (Cloister)")!=items.end();
     bool coach=items.find("Stage Coach (Network)")!=items.end();
@@ -254,7 +254,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
     bool sanitarium=items.find("Sanitarium (Treatment)")!=items.end();
     bool survivalist=items.find("Survivalist (Bonfire)")!=items.end();
     bool blacksmith=items.find("Blacksmith (Weaponsmithing)")!=items.end();
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"abbey.upgrades.json");
         std::ifstream base_file("./base/abbey.upgrades.json");
@@ -277,7 +277,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
                         {"tree_id": "guild.skill_levels","requirement_code": "b"},
                         {"tree_id": "blacksmith.weapon","requirement_code": "b"},
                         {"tree_id": "blacksmith.armour","requirement_code": "b"}*/
-
+ 
     {
         char level='b';
         std::ofstream output_file(ap_tree_path+"stage_coach.upgrades.json");
@@ -308,7 +308,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"nomad_wagon.upgrades.json");
         std::ifstream base_file("./base/nomad_wagon.upgrades.json");
@@ -328,7 +328,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"sanitarium.upgrades.json");
         std::ifstream base_file("./base/sanitarium.upgrades.json");
@@ -348,7 +348,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"tavern.upgrades.json");
         std::ifstream base_file("./base/tavern.upgrades.json");
@@ -368,7 +368,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"blacksmith.upgrades.json");
         std::ifstream base_file("./base/blacksmith.upgrades.json");
@@ -388,7 +388,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"camping_trainer.upgrades.json");
         std::ifstream base_file("./base/camping_trainer.upgrades.json");
@@ -408,7 +408,7 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         output_file.close();
         base_file.close();
     }
-
+ 
     {
         std::ofstream output_file(ap_tree_path+"guild.upgrades.json");
         std::ifstream base_file("./base/guild.upgrades.json");
@@ -429,21 +429,21 @@ void ModGenerator::APTreeSetter(std::string ap_tree_path){
         base_file.close();
     }
 }
-
+ 
 void ModGenerator::APPlayerNameSetter(std::string ap_names_path){
-
+ 
     std::ifstream base_file("./base/names.string_table.xml");
     
     std::vector<std::string> file_content;
     std::string line;
-
+ 
     while(getline(base_file,line)){
         file_content.push_back(line);
     }
     base_file.close();
-
+ 
     std::ofstream output_file(ap_names_path);
-
+ 
     for(int i=0;i<3;i++){
         output_file<<file_content[i]<<'\n';
     }
@@ -454,25 +454,38 @@ void ModGenerator::APPlayerNameSetter(std::string ap_names_path){
         output_file<<file_content[i]<<"\n";
     }
 }
-
+ 
 void ModGenerator::Generate(std::string output_path){
     APStringsGenerate(output_path+"/localization/archipelago_items.string_table.xml");
     APLootSetter(output_path+"/loot/loot.json");
     APQuestSetter(output_path+"/campaign/quest/quest.plot_quests.json");
     APQuestGenerationSetter(output_path+"/campaign/quest/quest.generation.json");
     APTreeSetter(output_path+"/upgrades/building/");
-    APPlayerNameSetter(output_path+"localization/names.string_table.xml");
-
-    fs::current_path("./localization");
-    fs::path start = fs::current_path();
-    
-    fs::current_path(fs::path(output_path) / "localization");
-    std::string compile="wine ";
-    compile.append(start / "localization.exe -prefix AP_Test > /dev/null 2>&1");
-    std::system(compile.c_str());
-
-    fs::current_path("..");
-    std::system("find . -type f ! -name modfiles.txt -printf '%P %s\\n' > modfiles.txt");
-
-    fs::current_path(start);
-};
+    APPlayerNameSetter(output_path+"/localization/names.string_table.xml");
+ 
+    const fs::path original = fs::current_path();
+    const fs::path exe = original / "localization" / "localization.exe";
+    const fs::path mod = fs::absolute(output_path);
+ 
+    fs::current_path(mod / "localization");
+#ifdef _WIN32
+    // cmd.exe needs an extra pair of quotes around the whole command
+    std::string compile = "\"\"" + exe.string() + "\" -prefix AP_Test > NUL 2>&1\"";
+#else
+    std::string compile = "WINEDEBUG=-all wine \"" + exe.string() + "\" -prefix AP_Test > /dev/null 2>&1";
+#endif
+    if (std::system(compile.c_str()) != 0) {
+        std::cerr << "localization.exe failed\n";
+    }
+ 
+    fs::current_path(mod);
+    {
+        std::ofstream list("modfiles.txt", std::ios::binary);
+        for (const auto& e : fs::recursive_directory_iterator(".")) {
+            if (!e.is_regular_file() || e.path().filename() == "modfiles.txt") continue;
+            list << e.path().lexically_relative(".").generic_string() << ' ' << e.file_size() << '\n';
+        }
+    }
+    fs::current_path(original);
+}
+ 
