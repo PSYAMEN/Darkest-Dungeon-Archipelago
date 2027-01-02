@@ -1,9 +1,15 @@
+#pragma once
+
+#include <cstdint>
+#include <filesystem>
 #include <map>
-#include <iostream>
+#include <mutex>
+#include <string>
+#include <unordered_map>
+#include <vector>
 
 #include "SaveModifier.hpp"
 #include "../APCpp/Archipelago.h"
-
 
 struct UpgradeLevel{
     std::string tree;
@@ -26,18 +32,27 @@ struct DualMap {
 
 class Client{
 private:
-    static DualMap UpgradeMap;
-    static DualMap TrinketMap;
-    static SaveModifier modifier;
-    static std::map<int,int> Recieved;
-    static std::map<int,int> AllItems;
+    inline static DualMap UpgradeMap;   // fill with add() before creating the Client
+    inline static DualMap TrinketMap;
+    inline static SaveModifier modifier;
+    inline static std::map<int64_t,int> Recieved;   // listed by the server this connection
+    inline static std::map<int64_t,int> AllItems;   // delivered to the save, ever
+
+    inline static std::filesystem::path saveDir;
+    inline static std::filesystem::path itemsFile;
+    inline static std::recursive_mutex saveMutex;
+    inline static std::unordered_map<std::string,size_t> known;
+
+    static void LoadItems();
+    static void SaveItems();
 public:
-    Client(std::string save_path,std::string ip,std::string,std::string slot_name,std::string passwd="");
-    //AP add item
-    static void GetNewItems();
-    static std::vector<std::string> GetNewTrinkets();//parses the new Trinkets to get the itmes it sends
-    static std::vector<std::string> GetNewUpgrades();//parses the new Upgrades to get the itmes it sends
-    static void RecievedItem(int id,bool notif);//called to use midifier to send item to save file
-    static void ClearAll();//does nothing caus uhh darkest dunegon is a pain in the ass
-    static void MarkChecked(int id);
+    Client(std::string save_path,std::string ip,std::string slot_name,std::string passwd="");
+    static void GetNewItems();      // sends completed locations
+    static std::vector<std::string> GetNewTrinkets();
+    static std::vector<std::string> GetNewUpgrades();
+    static void RecievedItem(int64_t id,bool notif);
+    static void ClearAll();
+    static void MarkChecked(int64_t id);
+    static void Exec();             // blocks while watching the saves
+    static bool ScanSaves();
 };

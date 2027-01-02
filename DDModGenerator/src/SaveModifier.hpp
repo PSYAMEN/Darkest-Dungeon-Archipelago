@@ -67,7 +67,7 @@ private:
     Entry previous_trinkets;
     std::vector<int32_t> previous_journal;
 public:
-    SaveModifier(std::string s);//path to the save folder
+    SaveModifier(std::string s="");//path to the save folder
     //Adding stuff when recieveing checks
     void AddUpgrade(Upgrade u);
     void AddTrinket(Trinket t);
