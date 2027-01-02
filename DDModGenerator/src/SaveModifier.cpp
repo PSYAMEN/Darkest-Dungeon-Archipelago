@@ -524,7 +524,33 @@ void SaveModifier::AddTrinket(Trinket t){
     Entry& trinkets = std::get<Entry>(base.content.at("trinkets"));
     Entry& items = std::get<Entry>(trinkets.content.at("items"));
     int new_highest = static_cast<int>(items.content.size());
+    if (t.id == "dd_trinket") {
+        Entry& dd_trinkets = std::get<Entry>(
+            base.content.at("darkest_dungeon_trinket_unlocks")
+        );
 
+        if (dd_trinkets.content.size() == 0) {
+            Entry dd_trinket;
+            dd_trinket.content["amount"] = int32_t{1};
+            dd_trinket.content["trinket_id"] = StringHash("dd_trinket");
+
+            dd_trinkets.content["0"] = dd_trinket;
+        }
+        else {
+            Entry& dd_trinket = std::get<Entry>(
+                dd_trinkets.content.at("0")
+            );
+
+            int32_t& amount = std::get<int32_t>(
+                dd_trinket.content.at("amount")
+            );
+
+            amount++;
+        }
+
+        WriteDsonFile(file,trikets_path);
+        return;
+    }
     Entry new_upgrade;
     new_upgrade.valid=true;
     new_upgrade.content["id"]=t.id;//will always be 0
@@ -553,7 +579,6 @@ void SaveModifier::AddJournal(int j){
 
 void SaveModifier::AddMission(Mission m){
     Entry file=GetFileContent(mission_path);
-    PrintDsonAsJson(file);
     Entry& base = std::get<Entry>(file.content.at("base_root"));
     Entry& quests = std::get<Entry>(base.content.at("completed_plot_quests_data"));
     int new_highest = static_cast<int>(quests.content.size());
@@ -564,7 +589,6 @@ void SaveModifier::AddMission(Mission m){
     new_mission.content["heroes"]=Entry();
     quests.content[std::to_string(new_highest)]=new_mission;
 
-    PrintDsonAsJson(file);
     WriteDsonFile(file,mission_path);
 }
 

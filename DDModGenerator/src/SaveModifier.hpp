@@ -32,7 +32,7 @@ struct Trinket{
     std::string id;
     std::string type="trinket";
     int amount=1;
-    std::vector<std::string> added_buffs;
+    std::vector<std::string> added_buffs={};
     std::string hero_name="";
     std::string previous_trinket_id = "";
     bool did_transform = false;
