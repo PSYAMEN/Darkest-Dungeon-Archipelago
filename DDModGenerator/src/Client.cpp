@@ -1,5 +1,6 @@
 #include "Client.hpp"
 
+#include <algorithm>
 #include <chrono>
 #include <fstream>
 #include <iostream>
@@ -68,25 +69,19 @@ std::vector<std::string> Client::GetNewUpgrades(){
             }
         }
     }
-    static size_t last=0;
-    if(new_upgrades.content.size()!=last){
-        last=new_upgrades.content.size();
-        std::cout<<"purchases: "<<last<<", matched: "<<parsed.size()<<'\n';
-    }
     return parsed;
 }
 
 void Client::GetNewItems(){
     std::lock_guard<std::recursive_mutex> lock(saveMutex);
+    int talismans=0;
     for(const auto& trinket:GetNewTrinkets()){
         int64_t id=TrinketMap.location_to_id.at(trinket);
-        if(trinket=="ap_dd_trinket"){
-            // one trinket id, three locations: take the next unchecked one
-            int64_t last=id+2;
-            while(id<last && checked.count(id)) id++;
+        if(trinket=="ap_dd_trinket") id+=std::min(talismans++,2);
+        if(checked.insert(id).second){      // send each one once
+            std::cout<<"Sending "<<trinket<<std::endl;
+            AP_SendItem(id);
         }
-        checked.insert(id);
-        AP_SendItem(id);
     }
     for(const auto& upgrade:GetNewUpgrades()){
         int64_t id=UpgradeMap.location_to_id.at(upgrade);
@@ -122,15 +117,15 @@ void Client::RecievedItem(int64_t id,bool notif){
                 break;
             }
             case ItemKind::Mission:{
-                Mission m;
-                m.plot_quest_id=item.target;
-                modifier.AddMission(m);
+                Mission mission;
+                mission.plot_quest_id=item.target;
+                modifier.AddMission(mission);
                 break;
             }
             case ItemKind::Trinket:{
-                Trinket t;
-                t.id=item.target;
-                modifier.AddTrinket(t);
+                Trinket trinket;
+                trinket.id=item.target;
+                modifier.AddTrinket(trinket);
                 break;
             }
             case ItemKind::Journal:

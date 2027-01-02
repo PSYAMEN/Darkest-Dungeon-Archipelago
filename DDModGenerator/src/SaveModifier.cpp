@@ -1,4 +1,3 @@
-
 #include "SaveModifier.hpp"
 
 #include <cstdint>
@@ -167,6 +166,7 @@ using TypeHints = std::unordered_map<std::string, FieldHint>;
 
 
 SaveModifier::SaveModifier(std::string s){
+    if(!s.empty() && s.back()!='/' && s.back()!='\\') s+='/';
     upgrades_path=s+"persist.upgrades.json";
     trikets_path=s+"persist.estate.json";
     journal_path=s+"persist.journal.json";
@@ -525,27 +525,19 @@ void SaveModifier::AddTrinket(Trinket t){
     Entry& trinkets = std::get<Entry>(base.content.at("trinkets"));
     Entry& items = std::get<Entry>(trinkets.content.at("items"));
     int new_highest = static_cast<int>(items.content.size());
+
     if (t.id == "dd_trinket") {
-        Entry& dd_trinkets = std::get<Entry>(
-            base.content.at("darkest_dungeon_trinket_unlocks")
-        );
+        Entry& dd_trinkets = std::get<Entry>(base.content.at("darkest_dungeon_trinket_unlocks"));
 
         if (dd_trinkets.content.size() == 0) {
             Entry dd_trinket;
             dd_trinket.content["amount"] = int32_t{1};
             dd_trinket.content["trinket_id"] = StringHash("dd_trinket");
-
             dd_trinkets.content["0"] = dd_trinket;
         }
         else {
-            Entry& dd_trinket = std::get<Entry>(
-                dd_trinkets.content.at("0")
-            );
-
-            int32_t& amount = std::get<int32_t>(
-                dd_trinket.content.at("amount")
-            );
-
+            Entry& dd_trinket = std::get<Entry>(dd_trinkets.content.at("0"));
+            int32_t& amount = std::get<int32_t>(dd_trinket.content.at("amount"));
             amount++;
         }
 
@@ -611,12 +603,7 @@ Entry SaveModifier::GetNewUpgrade(){
         node=next;
     }
 
-    for(const auto& [key,value] : node->content){
-        if(previous_upgrades.content.find(key)==previous_upgrades.content.end()){
-            new_upgrades.content[key]=value;
-        }
-    }
-    new_upgrades.content=node->content;   // every purchase, every time
+    new_upgrades.content=node->content;   // everything, every time
     return new_upgrades;
 }
 
@@ -637,12 +624,7 @@ Entry SaveModifier::GetNewTrinket(){
         node=next;
     }
 
-    for(const auto& [key,value] : node->content){
-        if(previous_trinkets.content.find(key)==previous_trinkets.content.end()){
-            new_trinkets.content[key]=value;
-        }
-    }
-    previous_trinkets=*node;
+    new_trinkets.content=node->content;   // everything, every time
     return new_trinkets;
 }
 
@@ -703,4 +685,3 @@ void SaveModifier::RemoveJournal(std::vector<int32_t> j){
 
     WriteDsonFile(file,journal_path);
 }
-
